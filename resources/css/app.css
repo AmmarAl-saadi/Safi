@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =============================================================
+   Exact FaceAttend Hospitality Clean Executive Platform Theme
+   • Primary Ocean Blue: #0B5497
+   • Surface Canvas:     #FFFEF9 (Ivory)
+   • Cards & Tables:     #FFFFFF (Clean solid white, no heavy glow)
+   • Subtle Border:      #E2E8F0
+   • Text Primary:       #0F172A
+   • Text Muted:         #64748B
+   ============================================================= */
+
+:root {
+  --bg-base:        #fffef9;
+  --bg-surface:     #ffffff;
+  --bg-card:        #ffffff;
+  --bg-card-hover:  #f8fafc;
+  --bg-sidebar:     #0b5497;
+  --bg-input:       #ffffff;
+
+  --accent:         #0b5497;
+  --accent-light:   #1572c2;
+  --accent-dark:    #073b6b;
+
+  --primary-btn:       #0b5497;
+  --primary-btn-hover: #073b6b;
+
+  --ocean:          #0b5497;
+  --ocean-dark:     #073b6b;
+
+  --ivory:          #fffef9;
+
+  --success:        #10b981;
+  --warning:        #d97706;
+  --danger:         #ef4444;
+
+  --text-primary:   #0f172a;
+  --text-secondary: #334155;
+  --text-muted:     #64748b;
+
+  --border:         #e2e8f0;
+  --border-subtle:  #f1f5f9;
+
+  --shadow-card:    0 1px 3px 0 rgba(11, 84, 151, 0.05), 0 1px 2px -1px rgba(11, 84, 151, 0.04), 0 0 0 1px #e2e8f0;
+  --radius:         16px;
+}
+
+/* Single unified typography across all sections */
+*, html, body, input, button, select, textarea {
+  font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif !important;
+}
+
+html, body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+/* FaceAttend Standard Executive Card */
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  box-shadow: var(--shadow-card);
+}
+
+/* Button & Nav Styling */
+.btn-primary {
+  background-color: #0b5497;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+}
+.btn-primary:hover {
+  background-color: #073b6b;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: var(--text-secondary);
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+}
+.btn-secondary:hover {
+  background-color: #f8fafc;
+}
+
+/* Printing styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
