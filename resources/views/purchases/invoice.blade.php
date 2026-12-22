@@ -13,7 +13,7 @@
                         <span class="text-lg font-black text-slate-900">
                             {{ app()->getLocale() === 'ar' ? 'فاتورة شراء' : 'Purchase Invoice' }}
                         </span>
-                        <span class="px-2 py-0.5 rounded-lg bg-[#0b5497] text-white text-xs font-black tracking-wide">
+                        <span class="px-2 py-0.5 rounded-lg bg-[#66001F] text-white text-xs font-black tracking-wide">
                             {{ $invoice->invoice_no }}
                         </span>
                     </div>
@@ -21,7 +21,7 @@
                     <p class="text-xs text-slate-500 mt-2">
                         {{ __('safi.supplier') }}:
                         @if($invoice->fromParty)
-                            <a href="{{ route('parties.show', $invoice->fromParty) }}" class="font-bold text-slate-800 hover:text-[#0b5497] hover:underline">
+                            <a href="{{ route('parties.show', $invoice->fromParty) }}" class="font-bold text-slate-800 hover:text-[#66001F] hover:underline">
                                 {{ $invoice->fromParty->name }}
                             </a>
                         @else
@@ -50,7 +50,7 @@
 
                     @php($payment = $invoice->purchasePayment())
                     @if($payment && $payment->isCheque())
-                        <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
+                        <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-bold bg-ocean-50 text-ocean-700 border border-ocean-200">
                             📝 {{ __('safi.paid_via_cheque') }} #{{ $payment->cheque_number }}
                         </span>
                     @elseif($payment && $payment->isCliq())
@@ -73,32 +73,32 @@
             <div class="overflow-x-auto">
                 <table class="w-full text-xs border-collapse">
                     <thead>
-                        <tr style="background-color: #00bcd4 !important;" class="text-white font-black text-center">
-                            <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;" class="w-12 border-r border-white/20">#</th>
-                            <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;" class="text-start border-r border-white/20">
+                        <tr style="background-color: #7F0A2B !important;" class="text-white font-black text-center">
+                            <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;" class="w-12 border-r border-white/20">#</th>
+                            <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;" class="text-start border-r border-white/20">
                                 {{ app()->getLocale() === 'ar' ? 'اسم الصنف' : 'Item' }}
                             </th>
-                            <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;" class="border-r border-white/20">
+                            <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;" class="border-r border-white/20">
                                 {{ app()->getLocale() === 'ar' ? 'الكمية' : 'Qty' }}
                             </th>
-                            <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;" class="border-r border-white/20">
+                            <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;" class="border-r border-white/20">
                                 {{ app()->getLocale() === 'ar' ? 'سعر الوحدة' : 'Unit Price' }}
                             </th>
-                            <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;" class="text-start border-r border-white/20 min-w-[140px]">
+                            <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;" class="text-start border-r border-white/20 min-w-[140px]">
                                 {{ __('safi.notes') }}
                             </th>
-                            <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;">
+                            <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;">
                                 {{ app()->getLocale() === 'ar' ? 'الإجمالي' : 'Amount' }}
                             </th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-100">
                         @foreach($invoice->lines() as $index => $line)
-                            <tr class="hover:bg-cyan-50/20">
+                            <tr class="hover:bg-ocean-50/20">
                                 <td class="px-3 py-3 text-center text-slate-400 font-bold">{{ $index + 1 }}</td>
                                 <td class="px-3 py-3 font-bold text-slate-900">{{ $line['item'] }}</td>
                                 <td class="px-3 py-3 text-center">
-                                    <span class="inline-flex items-center justify-center min-w-[2.5rem] px-2 py-1 rounded-lg bg-cyan-50 border border-cyan-200 text-cyan-700 font-black">
+                                    <span class="inline-flex items-center justify-center min-w-[2.5rem] px-2 py-1 rounded-lg bg-ocean-50 border border-ocean-200 text-ocean-700 font-black">
                                         {{ $line['quantity'] }}
                                     </span>
                                 </td>
@@ -145,7 +145,7 @@
                         <span class="font-black text-slate-800 text-sm">
                             {{ app()->getLocale() === 'ar' ? 'الإجمالي الكلي (JD)' : 'Grand Total (JD)' }}
                         </span>
-                        <span class="text-base font-black text-[#0b5497]">{{ format_money($invoice->grand_total) }}</span>
+                        <span class="text-base font-black text-[#66001F]">{{ format_money($invoice->grand_total) }}</span>
                     </div>
                 </div>
             </div>
@@ -220,7 +220,7 @@
                     </a>
                 @endif
 
-                <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-[#0b5497] hover:bg-[#073b6b] text-white text-xs font-bold shadow-sm transition">
+                <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-[#66001F] hover:bg-[#52001A] text-white text-xs font-bold shadow-sm transition">
                     {{ app()->getLocale() === 'ar' ? 'طباعة الفاتورة' : 'Print Invoice' }}
                 </button>
             </div>
@@ -237,7 +237,7 @@
             }
 
             body,
-            .bg-\[\#fffef9\] {
+            .bg-\[\#FEFCEF\] {
                 background: #ffffff !important;
             }
 

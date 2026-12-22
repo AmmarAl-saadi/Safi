@@ -13,35 +13,35 @@ export default {
     theme: {
         extend: {
             colors: {
-                // Exact FaceAttend Hospitality Ocean Blue & Ivory Palette
+                // Burgundy & Cream master palette (aliased to existing keys to preserve all views)
                 ocean: {
-                    DEFAULT: '#0b5497',
-                    50: '#f0f7ff',
-                    100: '#e0effe',
-                    200: '#bae0fd',
-                    300: '#7cc5fb',
-                    400: '#36a5f7',
-                    500: '#0c87eb',
-                    600: '#0b5497', // Exact FaceAttend Primary
-                    700: '#073b6b', // Exact FaceAttend Dark
-                    800: '#09365e',
-                    900: '#0d2e4f',
+                    DEFAULT: '#66001F',
+                    50: '#FBEFF2',
+                    100: '#F5D9E0',
+                    200: '#EAB4C2',
+                    300: '#D67B93',
+                    400: '#B84262',
+                    500: '#9A1B3D',
+                    600: '#66001F', // Primary Burgundy
+                    700: '#52001A', // Dark Burgundy
+                    800: '#450015',
+                    900: '#3D0012',
                 },
                 ivory: {
-                    base: '#fffef9',
-                    alt: '#fbf8ef',
+                    base: '#FEFCEF',
+                    alt: '#F8F3E2',
                 },
                 safi: {
-                    50: '#f0f7ff',
-                    100: '#e0effe',
-                    200: '#bae0fd',
-                    300: '#7cc5fb',
-                    400: '#36a5f7',
-                    500: '#0c87eb',
-                    600: '#0b5497',
-                    700: '#073b6b',
-                    800: '#09365e',
-                    900: '#0d2e4f',
+                    50: '#FBEFF2',
+                    100: '#F5D9E0',
+                    200: '#EAB4C2',
+                    300: '#D67B93',
+                    400: '#B84262',
+                    500: '#9A1B3D',
+                    600: '#66001F',
+                    700: '#52001A',
+                    800: '#450015',
+                    900: '#3D0012',
                 }
             },
             fontFamily: {

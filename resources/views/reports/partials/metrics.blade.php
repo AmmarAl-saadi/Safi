@@ -9,18 +9,18 @@
 @endphp
 
 <!-- Net Profit Formula Card (Solid FaceAttend Card, no gradients, no emojis) -->
-<div class="net-profit-banner mb-6 p-5 rounded-2xl bg-[#0b5497] text-white border border-[#073b6b] shadow-sm">
+<div class="net-profit-banner mb-6 p-5 rounded-2xl bg-[#66001F] text-white border border-[#52001A] shadow-sm">
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
         <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-blue-200">
+            <div class="text-xs font-bold uppercase tracking-wider text-ocean-200">
                 {{ __('safi.net_profit_formula') }}
             </div>
-            <div class="text-xs text-blue-100 mt-1">
+            <div class="text-xs text-ocean-100 mt-1">
                 {{ __('safi.net_profit_formula_desc') }}
             </div>
         </div>
-        <div class="text-start md:text-end bg-[#073b6b] p-3 px-5 rounded-xl border border-white/10">
-            <span class="text-xs text-blue-200 block font-semibold">{{ __('safi.net_profit') }}</span>
+        <div class="text-start md:text-end bg-[#52001A] p-3 px-5 rounded-xl border border-white/10">
+            <span class="text-xs text-ocean-200 block font-semibold">{{ __('safi.net_profit') }}</span>
             <span class="text-2xl font-black tracking-tight text-white whitespace-nowrap">
                 {!! format_money($report->netProfit) !!}
             </span>
@@ -61,11 +61,11 @@
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3 pb-2 border-b border-slate-200/80">
         <div class="flex items-center gap-3">
             <span class="text-xs font-black text-slate-800 uppercase tracking-wider">{{ __('safi.treasury_flow_in_period') }}</span>
-            <div class="px-2.5 py-0.5 rounded-lg bg-[#0b5497] text-white text-[11px] font-bold flex items-center gap-1 shadow-2xs">
+            <div class="px-2.5 py-0.5 rounded-lg bg-[#66001F] text-white text-[11px] font-bold flex items-center gap-1 shadow-2xs">
                 <span>{{ __('safi.treasury_balance') }}:</span>
                 <span class="font-black">{!! format_money($report->currentTreasuryBalance) !!}</span>
             </div>
-            <a href="{{ route('treasury.index') }}" class="text-[11px] text-[#0b5497] hover:underline font-bold no-print hidden">({{ __('safi.treasury') }} &rarr;)</a>
+            <a href="{{ route('treasury.index') }}" class="text-[11px] text-[#66001F] hover:underline font-bold no-print hidden">({{ __('safi.treasury') }} &rarr;)</a>
         </div>
         <div class="text-[11px] text-slate-500 font-semibold flex items-center gap-3">
             <span>{{ __('safi.in_stock_count') }}: <strong class="text-slate-800">{{ $report->inStockCount }}</strong></span>
@@ -86,7 +86,7 @@
         </div>
 
         <div class="p-3 rounded-xl bg-white border border-slate-200 shadow-2xs">
-            <span class="text-[11px] font-bold text-blue-700 block">{{ __('safi.cheques_in_period') }}</span>
+            <span class="text-[11px] font-bold text-ocean-700 block">{{ __('safi.cheques_in_period') }}</span>
             <span class="text-base font-black text-slate-900 mt-1 block">{!! format_money($report->treasuryChequesIn) !!}</span>
             <span class="text-[10px] text-slate-400">شيكات مقبوضة اليوم</span>
         </div>
@@ -98,7 +98,7 @@
         </div>
 
         <div class="p-3 rounded-xl bg-white border border-slate-200 shadow-2xs">
-            <span class="text-[11px] font-bold text-indigo-700 block">{{ __('safi.cheques_out_period') }}</span>
+            <span class="text-[11px] font-bold text-ocean-700 block">{{ __('safi.cheques_out_period') }}</span>
             <span class="text-base font-black text-slate-900 mt-1 block">{!! format_money($report->treasuryChequesOut) !!}</span>
             <span class="text-[10px] text-slate-400">شيكات صدرت لموردين</span>
         </div>
@@ -151,7 +151,7 @@
                                 <div class="flex items-center gap-1 flex-wrap">
                                     <span class="font-bold text-slate-900 leading-snug">{{ $row['item'] }}</span>
                                     @if(($row['quantity'] ?? 1) > 1)
-                                        <span class="px-1.5 py-0.2 rounded bg-cyan-50 border border-cyan-200 text-cyan-700 text-[9.5px] font-black">
+                                        <span class="px-1.5 py-0.2 rounded bg-ocean-50 border border-ocean-200 text-ocean-700 text-[9.5px] font-black">
                                             ×{{ $row['quantity'] }}
                                         </span>
                                     @endif
@@ -182,8 +182,8 @@
                             </td>
                             <td class="py-2 px-2 text-center whitespace-nowrap">
                                 @if(($row['in_stock_count'] ?? ($row['is_in_stock'] ? 1 : 0)) > 0)
-                                    <span class="inline-flex items-center font-bold text-[#0b5497]">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-[#0b5497] {{ app()->getLocale() === 'ar' ? 'ml-1' : 'mr-1' }}"></span>
+                                    <span class="inline-flex items-center font-bold text-[#66001F]">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-[#66001F] {{ app()->getLocale() === 'ar' ? 'ml-1' : 'mr-1' }}"></span>
                                         @if(($row['quantity'] ?? 1) > 1)
                                             {{ $row['in_stock_count'] }}/{{ $row['quantity'] }} {{ __('safi.in_stock') }}
                                         @else

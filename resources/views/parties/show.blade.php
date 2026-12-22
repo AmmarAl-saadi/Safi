@@ -83,7 +83,7 @@
                                     @foreach($row['lines'] as $line)
                                         <span class="flex items-center gap-1.5 flex-wrap leading-tight">
                                             <span class="font-bold text-slate-900">{{ $line['item'] }}</span>
-                                            <span class="px-1.5 py-0.5 rounded bg-cyan-50 border border-cyan-200 text-cyan-700 text-[10px] font-black">×{{ $line['quantity'] }}</span>
+                                            <span class="px-1.5 py-0.5 rounded bg-ocean-50 border border-ocean-200 text-ocean-700 text-[10px] font-black">×{{ $line['quantity'] }}</span>
                                         </span>
                                     @endforeach
                                 </td>

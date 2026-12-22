@@ -24,7 +24,7 @@
         </div>
 
         <div class="p-5 bg-white rounded-2xl border border-slate-200 shadow-sm flex items-center justify-center">
-            <a href="{{ route('employees.create') }}" class="w-full h-full flex items-center justify-center p-3 rounded-xl bg-[#0b5497] hover:bg-[#073b6b] text-white font-bold transition shadow-sm text-center">
+            <a href="{{ route('employees.create') }}" class="w-full h-full flex items-center justify-center p-3 rounded-xl bg-[#66001F] hover:bg-[#52001A] text-white font-bold transition shadow-sm text-center">
                 <span>{{ __('إضافة موظف جديد') }}</span>
             </a>
         </div>
@@ -33,14 +33,14 @@
     <!-- Filter & Search Bar -->
     <div class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm mb-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <form method="GET" action="{{ route('employees.index') }}" class="flex flex-wrap items-center gap-3 w-full md:w-auto">
-            <input type="text" name="search" value="{{ $search }}" placeholder="{{ __('بحث بالاسم، المسمى، أو الهاتف...') }}" class="text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] w-64 shadow-sm" />
-            <select name="status" onchange="this.form.submit()" class="text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm">
+            <input type="text" name="search" value="{{ $search }}" placeholder="{{ __('بحث بالاسم، المسمى، أو الهاتف...') }}" class="text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] w-64 shadow-sm" />
+            <select name="status" onchange="this.form.submit()" class="text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm">
                 <option value="">{{ __('جميع الحالات') }}</option>
                 <option value="active" {{ $status === 'active' ? 'selected' : '' }}>{{ __('على رأس عمله') }}</option>
                 <option value="on_leave" {{ $status === 'on_leave' ? 'selected' : '' }}>{{ __('في إجازة') }}</option>
                 <option value="terminated" {{ $status === 'terminated' ? 'selected' : '' }}>{{ __('منتهي العقد / متوقف') }}</option>
             </select>
-            <button type="submit" class="px-4 py-2 bg-[#0b5497] text-white rounded-xl text-xs font-bold hover:bg-[#073b6b] transition shadow-sm">
+            <button type="submit" class="px-4 py-2 bg-[#66001F] text-white rounded-xl text-xs font-bold hover:bg-[#52001A] transition shadow-sm">
                 {{ __('بحث') }}
             </button>
             @if($search || $status)
@@ -72,7 +72,7 @@
                         <tr class="hover:bg-slate-50/80 transition">
                             <td class="p-3.5 font-bold text-slate-400">{{ $emp->id }}</td>
                             <td class="p-3.5 font-black text-slate-900">
-                                <a href="{{ route('employees.show', $emp) }}" class="hover:text-[#0b5497] hover:underline">
+                                <a href="{{ route('employees.show', $emp) }}" class="hover:text-[#66001F] hover:underline">
                                     {{ $emp->name }}
                                 </a>
                             </td>
@@ -91,7 +91,7 @@
                             </td>
                             <td class="p-3.5 text-center">
                                 <div class="flex items-center justify-center gap-2">
-                                    <a href="{{ route('employees.show', $emp) }}" class="px-3 py-1 bg-[#0b5497] hover:bg-[#073b6b] text-white font-bold rounded-lg text-[11px] shadow-sm transition">
+                                    <a href="{{ route('employees.show', $emp) }}" class="px-3 py-1 bg-[#66001F] hover:bg-[#52001A] text-white font-bold rounded-lg text-[11px] shadow-sm transition">
                                         {{ __('السجل المالي') }}
                                     </a>
                                     <a href="{{ route('employees.edit', $emp) }}" class="px-2.5 py-1 text-slate-600 hover:text-slate-900 border border-slate-200 hover:bg-slate-50 font-bold rounded-lg text-[11px] transition">

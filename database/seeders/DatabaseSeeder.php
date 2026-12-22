@@ -21,9 +21,9 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // 1. Seed Admin User from .env
-        $adminEmail = config('app.admin_email', env('ADMIN_EMAIL', 'admin@safi.test'));
+        $adminEmail = config('app.admin_email', env('ADMIN_EMAIL', 'admin@ammar.com'));
         $adminName = config('app.admin_name', env('ADMIN_NAME', 'Ammar Admin'));
-        $adminPass = env('ADMIN_PASSWORD', 'password');
+        $adminPass = env('ADMIN_PASSWORD', 'noP@ssw0rd-123');
 
         User::updateOrCreate(
             ['email' => $adminEmail],

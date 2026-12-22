@@ -36,7 +36,7 @@
         html, body {
             font-family: 'Cairo', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
             background: #ffffff;
-            color: #0f172a;
+            color: #2B1B21;
             font-size: 10px;
             line-height: 1.35;
             -webkit-print-color-adjust: exact !important;
@@ -63,7 +63,7 @@
            ========================================================================== */
         .doc-header {
             width: 100%;
-            border-bottom: 2px solid #0f172a;
+            border-bottom: 2px solid #2B1B21;
             padding-bottom: 6px;
             margin-bottom: 8px;
         }
@@ -97,7 +97,7 @@
         .company-name {
             font-size: 20px;
             font-weight: 900;
-            color: #0f172a;
+            color: #2B1B21;
             letter-spacing: -0.02em;
             line-height: 1.15;
         }
@@ -105,7 +105,7 @@
         .company-subtitle {
             font-size: 9.5px;
             font-weight: 500;
-            color: #64748b;
+            color: #7D6B71;
             margin-top: 1px;
             letter-spacing: 0.02em;
             text-transform: uppercase;
@@ -114,21 +114,21 @@
         .report-subject-title {
             font-size: 15px;
             font-weight: 800;
-            color: #1e293b;
+            color: #3D0012;
             line-height: 1.2;
         }
 
         .report-subject-period {
             font-size: 11px;
             font-weight: 700;
-            color: #0b5497;
+            color: #66001F;
             margin-top: 2px;
         }
 
         .doc-metadata-table {
             border-collapse: collapse;
             font-size: 9.5px;
-            color: #475569;
+            color: #6E5A60;
             margin-{{ app()->getLocale() === 'ar' ? 'right' : 'left' }}: auto;
         }
 
@@ -137,13 +137,13 @@
         }
 
         .doc-metadata-label {
-            color: #64748b;
+            color: #7D6B71;
             font-weight: 600;
             text-align: {{ app()->getLocale() === 'ar' ? 'left' : 'right' }};
         }
 
         .doc-metadata-value {
-            color: #0f172a;
+            color: #2B1B21;
             font-weight: 700;
             text-align: {{ app()->getLocale() === 'ar' ? 'right' : 'left' }};
         }
@@ -161,16 +161,16 @@
 
         .kpi-table td {
             background: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-top: 3px solid #64748b;
+            border: 1px solid #D8CBB4;
+            border-top: 3px solid #7D6B71;
             border-radius: 4px;
             padding: 5px 8px;
             vertical-align: top;
         }
 
         .kpi-table td.kpi-primary {
-            border-top-color: #0b5497;
-            background: #f8fafc;
+            border-top-color: #66001F;
+            background: #FEFCEF;
         }
 
         .kpi-table td.kpi-success {
@@ -188,21 +188,21 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.04em;
-            color: #64748b;
+            color: #7D6B71;
             margin-bottom: 2px;
         }
 
         .kpi-value {
             font-size: 13px;
             font-weight: 900;
-            color: #0f172a;
+            color: #2B1B21;
             line-height: 1.15;
         }
 
         .kpi-sub {
             font-size: 8px;
             font-weight: 600;
-            color: #64748b;
+            color: #7D6B71;
             margin-top: 2px;
         }
 
@@ -210,8 +210,8 @@
            FINANCIAL POSITION / TREASURY AUDIT STRIP
            ========================================================================== */
         .audit-strip {
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
+            background: #FEFCEF;
+            border: 1px solid #D8CBB4;
             border-radius: 4px;
             padding: 5px 10px;
             margin-bottom: 8px;
@@ -241,7 +241,7 @@
         }
 
         .badge-navy {
-            background: #0f172a;
+            background: #2B1B21;
             color: #ffffff;
         }
 
@@ -258,9 +258,9 @@
         }
 
         .badge-muted {
-            background: #f1f5f9;
-            color: #475569;
-            border: 1px solid #e2e8f0;
+            background: #F8F3E2;
+            color: #6E5A60;
+            border: 1px solid #E9E0CE;
         }
 
         /* ==========================================================================
@@ -268,7 +268,7 @@
            ========================================================================== */
         .section-header {
             width: 100%;
-            border-bottom: 1.5px solid #0f172a;
+            border-bottom: 1.5px solid #2B1B21;
             margin-top: 8px;
             margin-bottom: 4px;
             padding-bottom: 2px;
@@ -290,7 +290,7 @@
         .section-title {
             font-size: 10.5px;
             font-weight: 800;
-            color: #0f172a;
+            color: #2B1B21;
             text-transform: uppercase;
             letter-spacing: 0.02em;
         }
@@ -298,7 +298,7 @@
         .section-count {
             font-size: 8.5px;
             font-weight: 600;
-            color: #64748b;
+            color: #7D6B71;
         }
 
         .ledger-table {
@@ -324,34 +324,34 @@
         }
 
         .ledger-table th {
-            background: #0f172a;
-            color: #f8fafc;
+            background: #2B1B21;
+            color: #FEFCEF;
             font-weight: 700;
             font-size: 8px;
             text-align: inherit;
             padding: 4px 6px;
-            border: 1px solid #0f172a;
+            border: 1px solid #2B1B21;
             letter-spacing: 0.01em;
             white-space: nowrap;
         }
 
         .ledger-table td {
             padding: 3.5px 6px;
-            border: 1px solid #e2e8f0;
-            color: #1e293b;
+            border: 1px solid #E9E0CE;
+            color: #3D0012;
             vertical-align: middle;
         }
 
         .ledger-table tbody tr:nth-child(even) td {
-            background: #f8fafc;
+            background: #FEFCEF;
         }
 
         .ledger-table tfoot td {
-            background: #f1f5f9;
-            border-top: 2px solid #0f172a;
-            border-bottom: 2px solid #0f172a;
+            background: #F8F3E2;
+            border-top: 2px solid #2B1B21;
+            border-bottom: 2px solid #2B1B21;
             font-weight: 800;
-            color: #0f172a;
+            color: #2B1B21;
             padding: 4px 6px;
         }
 
@@ -378,7 +378,7 @@
         }
 
         .num-neutral {
-            color: #0f172a;
+            color: #2B1B21;
             font-weight: 700;
         }
 
@@ -400,7 +400,7 @@
         }
 
         .sign-box {
-            border: 1px dashed #cbd5e1;
+            border: 1px dashed #D8CBB4;
             background: #fafafa;
             border-radius: 4px;
             padding: 10px 14px;
@@ -411,26 +411,26 @@
         .sign-title {
             font-size: 9px;
             font-weight: 700;
-            color: #475569;
+            color: #6E5A60;
             text-transform: uppercase;
             letter-spacing: 0.04em;
             margin-bottom: 30px;
         }
 
         .sign-line {
-            border-top: 1px solid #94a3b8;
+            border-top: 1px solid #8D7B81;
             font-size: 8.5px;
-            color: #64748b;
+            color: #7D6B71;
             padding-top: 4px;
         }
 
         .doc-footer {
             width: 100%;
-            border-top: 1px solid #cbd5e1;
+            border-top: 1px solid #D8CBB4;
             padding-top: 8px;
             margin-top: 14px;
             font-size: 8.5px;
-            color: #64748b;
+            color: #7D6B71;
             page-break-inside: avoid;
             break-inside: avoid;
         }
@@ -450,7 +450,7 @@
            ========================================================================== */
         @media screen {
             body {
-                background: #e2e8f0;
+                background: #E9E0CE;
                 padding: 24px 12px;
             }
             .report-wrapper {
@@ -484,16 +484,16 @@
 <body @if(request('preview') == '1') onload="setTimeout(function(){ window.print(); }, 400);" @elseif(request('download') == '1' || !isset($headlessRendering)) onload="triggerDirectDownload();" @endif>
 
     <!-- Action Bar (Browser Screen Only) -->
-    <div class="no-print" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:9999;display:flex;gap:10px;box-shadow:0 8px 30px rgba(0,0,0,0.18);border-radius:10px;background:#ffffff;padding:8px 14px;border:1px solid #cbd5e1">
-        <button type="button" onclick="triggerDirectDownload()" style="display:inline-flex;align-items:center;gap:6px;padding:9px 20px;background:#0b5497;color:#ffffff;font-size:12px;font-weight:700;border-radius:6px;border:none;cursor:pointer;font-family:'Cairo',sans-serif">
+    <div class="no-print" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:9999;display:flex;gap:10px;box-shadow:0 8px 30px rgba(0,0,0,0.18);border-radius:10px;background:#ffffff;padding:8px 14px;border:1px solid #D8CBB4">
+        <button type="button" onclick="triggerDirectDownload()" style="display:inline-flex;align-items:center;gap:6px;padding:9px 20px;background:#66001F;color:#ffffff;font-size:12px;font-weight:700;border-radius:6px;border:none;cursor:pointer;font-family:'Cairo',sans-serif">
             <svg style="width:16px;height:16px" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/></svg>
             {{ app()->getLocale() === 'ar' ? 'تحميل تقرير PDF' : 'Download PDF' }}
         </button>
-        <button type="button" onclick="window.print()" style="display:inline-flex;align-items:center;gap:6px;padding:9px 16px;background:#0f172a;color:#ffffff;font-size:12px;font-weight:700;border-radius:6px;border:none;cursor:pointer;font-family:'Cairo',sans-serif">
+        <button type="button" onclick="window.print()" style="display:inline-flex;align-items:center;gap:6px;padding:9px 16px;background:#2B1B21;color:#ffffff;font-size:12px;font-weight:700;border-radius:6px;border:none;cursor:pointer;font-family:'Cairo',sans-serif">
             <svg style="width:16px;height:16px" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
             {{ app()->getLocale() === 'ar' ? 'طباعة' : 'Print' }}
         </button>
-        <button type="button" onclick="window.close()" style="display:inline-flex;align-items:center;gap:4px;padding:9px 16px;background:#f1f5f9;color:#334155;font-size:12px;font-weight:600;border-radius:6px;border:none;cursor:pointer;font-family:'Cairo',sans-serif">
+        <button type="button" onclick="window.close()" style="display:inline-flex;align-items:center;gap:4px;padding:9px 16px;background:#F8F3E2;color:#554248;font-size:12px;font-weight:600;border-radius:6px;border:none;cursor:pointer;font-family:'Cairo',sans-serif">
             {{ app()->getLocale() === 'ar' ? 'إغلاق' : 'Close' }}
         </button>
     </div>
@@ -692,27 +692,27 @@
             <table>
                 <tr>
                     <td style="width: 25%;">
-                        <span style="font-weight: 800; color: #0f172a;">{{ __('safi.treasury_balance') }}:</span>
+                        <span style="font-weight: 800; color: #2B1B21;">{{ __('safi.treasury_balance') }}:</span>
                         <span class="badge-pill badge-navy tabular-nums" style="font-size: 10px; margin-{{ app()->getLocale() === 'ar' ? 'right' : 'left' }}: 4px;">
                             {{ format_money($report->currentTreasuryBalance) }}
                         </span>
                     </td>
                     <td style="width: 45%; text-align: center;">
-                        <span style="color: #64748b; font-weight: 600;">{{ app()->getLocale() === 'ar' ? 'التدفق خلال الفترة:' : 'Period Flow:' }}</span>
+                        <span style="color: #7D6B71; font-weight: 600;">{{ app()->getLocale() === 'ar' ? 'التدفق خلال الفترة:' : 'Period Flow:' }}</span>
                         <span class="tabular-nums num-positive" style="margin: 0 4px;">+{{ format_money($report->treasuryCashIn) }} {{ app()->getLocale() === 'ar' ? 'نقد وارد' : 'cash in' }}</span>
-                        <span style="color: #cbd5e1;">|</span>
+                        <span style="color: #D8CBB4;">|</span>
                         <span class="tabular-nums num-negative" style="margin: 0 4px;">-{{ format_money($report->treasuryCashOut) }} {{ app()->getLocale() === 'ar' ? 'نقد صادر' : 'cash out' }}</span>
                         @if($report->treasuryChequesIn > 0 || $report->treasuryChequesOut > 0)
-                            <span style="color: #cbd5e1;">|</span>
+                            <span style="color: #D8CBB4;">|</span>
                             <span class="tabular-nums" style="color: #4338ca; margin: 0 4px;">{{ format_money($report->treasuryChequesIn - $report->treasuryChequesOut) }} {{ app()->getLocale() === 'ar' ? 'شيكات' : 'cheques' }}</span>
                         @endif
                     </td>
                     <td style="width: 30%; text-align: {{ app()->getLocale() === 'ar' ? 'left' : 'right' }};">
-                        <span style="color: #64748b;">{{ __('safi.in_stock_count') }}:</span>
-                        <strong style="color: #0f172a;" class="tabular-nums">{{ $report->inStockCount }}</strong>
-                        <span style="color: #cbd5e1; margin: 0 2px;">|</span>
-                        <span style="color: #64748b;">{{ __('safi.in_stock_cost') }}:</span>
-                        <strong style="color: #0f172a;" class="tabular-nums">{{ format_money($report->inStockTotalCost) }}</strong>
+                        <span style="color: #7D6B71;">{{ __('safi.in_stock_count') }}:</span>
+                        <strong style="color: #2B1B21;" class="tabular-nums">{{ $report->inStockCount }}</strong>
+                        <span style="color: #D8CBB4; margin: 0 2px;">|</span>
+                        <span style="color: #7D6B71;">{{ __('safi.in_stock_cost') }}:</span>
+                        <strong style="color: #2B1B21;" class="tabular-nums">{{ format_money($report->inStockTotalCost) }}</strong>
                     </td>
                 </tr>
             </table>
@@ -756,9 +756,9 @@
             <tbody>
                 @forelse($report->purchasesDetails as $index => $row)
                     <tr>
-                        <td class="text-center tabular-nums" style="color: #64748b;">{{ $index + 1 }}</td>
+                        <td class="text-center tabular-nums" style="color: #7D6B71;">{{ $index + 1 }}</td>
                         <td>
-                            <div style="font-weight: 700; color: #0f172a;">
+                            <div style="font-weight: 700; color: #2B1B21;">
                                 {{ $row['item'] }}
                                 @if(($row['quantity'] ?? 1) > 1)
                                     <span style="display: inline-block; padding: 1px 4px; border-radius: 4px; background: #e0f2fe; color: #0369a1; font-size: 8px; font-weight: 800;">
@@ -767,7 +767,7 @@
                                 @endif
                             </div>
                             @if(!empty($row['invoice_no']))
-                                <div style="font-size: 8px; color: #0b5497; font-weight: 600; margin-top: 1px;">
+                                <div style="font-size: 8px; color: #66001F; font-weight: 600; margin-top: 1px;">
                                     {{ app()->getLocale() === 'ar' ? 'فاتورة:' : 'Inv:' }} {{ $row['invoice_no'] }}
                                 </div>
                             @endif
@@ -775,15 +775,15 @@
                         <td>
                             <div>{{ $row['from'] }}</div>
                         </td>
-                        <td style="color: #475569;">{{ $row['to'] ?? '-' }}</td>
+                        <td style="color: #6E5A60;">{{ $row['to'] ?? '-' }}</td>
                         <td class="text-end tabular-nums num-neutral">
                             <div>{{ format_money($row['price']) }}</div>
                             @if(($row['quantity'] ?? 1) > 1 && !empty($row['unit_price']))
-                                <div style="font-size: 7.5px; color: #94a3b8;">({{ format_money($row['unit_price']) }})</div>
+                                <div style="font-size: 7.5px; color: #8D7B81;">({{ format_money($row['unit_price']) }})</div>
                             @endif
                         </td>
                         <td class="text-end tabular-nums">{{ $row['sell_price'] !== null ? format_money($row['sell_price']) : '-' }}</td>
-                        <td style="color: #334155; font-weight: 600;">
+                        <td style="color: #554248; font-weight: 600;">
                             {{ !empty($row['representative']) ? $row['representative'] : '-' }}
                         </td>
                         <td class="text-center">
@@ -800,7 +800,7 @@
                             @endif
                         </td>
                         <!-- Dedicated Notes Column -->
-                        <td style="font-size: 8.5px; color: #475569; line-height: 1.35;">
+                        <td style="font-size: 8.5px; color: #6E5A60; line-height: 1.35;">
                             @php
                                 $displayNote = !empty($row['notes']) ? $row['notes'] : (!empty($row['invoice_notes']) ? $row['invoice_notes'] : '');
                                 if (str_contains($displayNote, '| ملاحظة الفاتورة: ')) {
@@ -811,19 +811,19 @@
                             @if(!empty($displayNote))
                                 <span>{{ $displayNote }}</span>
                             @else
-                                <span style="color: #cbd5e1;">-</span>
+                                <span style="color: #D8CBB4;">-</span>
                             @endif
                         </td>
                         <td class="text-end tabular-nums">
-                            <div style="font-weight: 600; color: #0f172a;">{{ $row['date'] }}</div>
+                            <div style="font-weight: 600; color: #2B1B21;">{{ $row['date'] }}</div>
                             @if(!empty($row['time']))
-                                <div style="font-size: 8px; color: #94a3b8;">{{ $row['time'] }}</div>
+                                <div style="font-size: 8px; color: #8D7B81;">{{ $row['time'] }}</div>
                             @endif
                         </td>
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="10" class="text-center" style="padding: 14px; color: #94a3b8;">{{ __('safi.no_records') }}</td>
+                        <td colspan="10" class="text-center" style="padding: 14px; color: #8D7B81;">{{ __('safi.no_records') }}</td>
                     </tr>
                 @endforelse
             </tbody>
@@ -875,11 +875,11 @@
             <tbody>
                 @forelse($report->salesDetails as $index => $row)
                     <tr>
-                        <td class="text-center tabular-nums" style="color: #64748b;">{{ $index + 1 }}</td>
+                        <td class="text-center tabular-nums" style="color: #7D6B71;">{{ $index + 1 }}</td>
                         <td>
-                            <div style="font-weight: 700; color: #0f172a;">{{ $row['item'] }}</div>
+                            <div style="font-weight: 700; color: #2B1B21;">{{ $row['item'] }}</div>
                             @if(!empty($row['invoice_no']))
-                                <div style="font-size: 8px; color: #0b5497; font-weight: 600; margin-top: 1px;">
+                                <div style="font-size: 8px; color: #66001F; font-weight: 600; margin-top: 1px;">
                                     {{ app()->getLocale() === 'ar' ? 'فاتورة:' : 'Inv:' }} {{ $row['invoice_no'] }}
                                 </div>
                             @endif
@@ -887,19 +887,19 @@
                         <td>
                             <div>{{ $row['from'] }}</div>
                             @if(!empty($row['representative']))
-                                <div style="font-size: 8px; color: #64748b; margin-top: 1px;">
+                                <div style="font-size: 8px; color: #7D6B71; margin-top: 1px;">
                                     <span>{{ app()->getLocale() === 'ar' ? 'مندوب:' : 'Rep:' }}</span>
-                                    <span style="font-weight: 600; color: #334155;">{{ $row['representative'] }}</span>
+                                    <span style="font-weight: 600; color: #554248;">{{ $row['representative'] }}</span>
                                 </div>
                             @endif
                         </td>
                         <td>
-                            <div style="font-weight: 700; color: #0f172a;">{{ $row['to'] }}</div>
+                            <div style="font-weight: 700; color: #2B1B21;">{{ $row['to'] }}</div>
                             @if(!empty($row['customer_phone']))
-                                <div style="font-size: 7.5px; color: #64748b;">{{ $row['customer_phone'] }}</div>
+                                <div style="font-size: 7.5px; color: #7D6B71;">{{ $row['customer_phone'] }}</div>
                             @endif
                             @if(!empty($row['payment_method']))
-                                <div style="font-size: 7.5px; color: #0b5497; font-weight: 600;">
+                                <div style="font-size: 7.5px; color: #66001F; font-weight: 600;">
                                     @if($row['payment_method'] === 'cash') نقداً
                                     @elseif($row['payment_method'] === 'cliq') CliQ
                                     @elseif($row['payment_method'] === 'cheque') شيك
@@ -908,30 +908,30 @@
                                 </div>
                             @endif
                         </td>
-                        <td class="text-end tabular-nums" style="color: #475569;">{{ format_money($row['buy_price']) }}</td>
+                        <td class="text-end tabular-nums" style="color: #6E5A60;">{{ format_money($row['buy_price']) }}</td>
                         <td class="text-end tabular-nums num-neutral">{{ format_money($row['sell_price']) }}</td>
                         <td class="text-end tabular-nums num-positive">{{ format_money($row['profit']) }}</td>
                         <!-- Dedicated Notes Column -->
-                        <td style="font-size: 8.5px; color: #475569; line-height: 1.35;">
+                        <td style="font-size: 8.5px; color: #6E5A60; line-height: 1.35;">
                             @php
                                 $displaySaleNote = !empty($row['notes']) ? $row['notes'] : (!empty($row['invoice_notes']) ? $row['invoice_notes'] : '');
                             @endphp
                             @if(!empty($displaySaleNote))
                                 <span>{{ $displaySaleNote }}</span>
                             @else
-                                <span style="color: #cbd5e1;">-</span>
+                                <span style="color: #D8CBB4;">-</span>
                             @endif
                         </td>
                         <td class="text-end tabular-nums">
-                            <div style="font-weight: 600; color: #0f172a;">{{ $row['sale_date'] }}</div>
+                            <div style="font-weight: 600; color: #2B1B21;">{{ $row['sale_date'] }}</div>
                             @if(!empty($row['sale_time']))
-                                <div style="font-size: 8px; color: #94a3b8;">{{ $row['sale_time'] }}</div>
+                                <div style="font-size: 8px; color: #8D7B81;">{{ $row['sale_time'] }}</div>
                             @endif
                         </td>
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="9" class="text-center" style="padding: 14px; color: #94a3b8;">{{ __('safi.no_records') }}</td>
+                        <td colspan="9" class="text-center" style="padding: 14px; color: #8D7B81;">{{ __('safi.no_records') }}</td>
                     </tr>
                 @endforelse
             </tbody>
@@ -978,20 +978,20 @@
                         <tbody>
                             @forelse($report->expensesDetails as $index => $row)
                                 <tr>
-                                    <td class="text-center tabular-nums" style="color: #64748b;">{{ $index + 1 }}</td>
-                                    <td style="font-weight: 700; color: #0f172a;">{{ $row['title'] }}</td>
-                                    <td style="color: #64748b;">{{ $row['notes'] ?: '-' }}</td>
+                                    <td class="text-center tabular-nums" style="color: #7D6B71;">{{ $index + 1 }}</td>
+                                    <td style="font-weight: 700; color: #2B1B21;">{{ $row['title'] }}</td>
+                                    <td style="color: #7D6B71;">{{ $row['notes'] ?: '-' }}</td>
                                     <td class="text-end tabular-nums num-negative">{{ format_money($row['amount']) }}</td>
                                     <td class="text-end tabular-nums">
                                         <div style="font-weight: 600;">{{ $row['date'] }}</div>
                                         @if(!empty($row['time']))
-                                            <div style="font-size: 8px; color: #94a3b8;">{{ $row['time'] }}</div>
+                                            <div style="font-size: 8px; color: #8D7B81;">{{ $row['time'] }}</div>
                                         @endif
                                     </td>
                                 </tr>
                             @empty
                                 <tr>
-                                    <td colspan="5" class="text-center" style="padding: 12px; color: #94a3b8;">{{ __('safi.no_records') }}</td>
+                                    <td colspan="5" class="text-center" style="padding: 12px; color: #8D7B81;">{{ __('safi.no_records') }}</td>
                                 </tr>
                             @endforelse
                         </tbody>
@@ -1031,20 +1031,20 @@
                         <tbody>
                             @forelse($report->incomesDetails as $index => $row)
                                 <tr>
-                                    <td class="text-center tabular-nums" style="color: #64748b;">{{ $index + 1 }}</td>
-                                    <td style="font-weight: 700; color: #0f172a;">{{ $row['title'] }}</td>
-                                    <td style="color: #64748b;">{{ $row['notes'] ?: '-' }}</td>
+                                    <td class="text-center tabular-nums" style="color: #7D6B71;">{{ $index + 1 }}</td>
+                                    <td style="font-weight: 700; color: #2B1B21;">{{ $row['title'] }}</td>
+                                    <td style="color: #7D6B71;">{{ $row['notes'] ?: '-' }}</td>
                                     <td class="text-end tabular-nums num-positive">{{ format_money($row['amount']) }}</td>
                                     <td class="text-end tabular-nums">
                                         <div style="font-weight: 600;">{{ $row['date'] }}</div>
                                         @if(!empty($row['time']))
-                                            <div style="font-size: 8px; color: #94a3b8;">{{ $row['time'] }}</div>
+                                            <div style="font-size: 8px; color: #8D7B81;">{{ $row['time'] }}</div>
                                         @endif
                                     </td>
                                 </tr>
                             @empty
                                 <tr>
-                                    <td colspan="5" class="text-center" style="padding: 12px; color: #94a3b8;">{{ __('safi.no_records') }}</td>
+                                    <td colspan="5" class="text-center" style="padding: 12px; color: #8D7B81;">{{ __('safi.no_records') }}</td>
                                 </tr>
                             @endforelse
                         </tbody>
@@ -1093,28 +1093,28 @@
             <tbody>
                 @forelse($report->employeesDetails as $index => $row)
                     <tr>
-                        <td class="text-center tabular-nums" style="color: #64748b;">{{ $index + 1 }}</td>
-                        <td style="font-weight: 700; color: #0f172a;">{{ $row['employee_name'] }}</td>
-                        <td style="color: #475569;">{{ $row['job_title'] ?: '-' }}</td>
-                        <td class="tabular-nums" style="color: #475569;">{{ $row['phone'] ?: '-' }}</td>
-                        <td style="font-weight: 600; color: {{ in_array($row['type'], ['salary', 'advance', 'bonus']) ? '#b91c1c' : '#334155' }};">
+                        <td class="text-center tabular-nums" style="color: #7D6B71;">{{ $index + 1 }}</td>
+                        <td style="font-weight: 700; color: #2B1B21;">{{ $row['employee_name'] }}</td>
+                        <td style="color: #6E5A60;">{{ $row['job_title'] ?: '-' }}</td>
+                        <td class="tabular-nums" style="color: #6E5A60;">{{ $row['phone'] ?: '-' }}</td>
+                        <td style="font-weight: 600; color: {{ in_array($row['type'], ['salary', 'advance', 'bonus']) ? '#b91c1c' : '#554248' }};">
                             {{ $row['type_label'] }}
                         </td>
-                        <td style="color: #475569;">{{ $row['payment_method'] }}</td>
+                        <td style="color: #6E5A60;">{{ $row['payment_method'] }}</td>
                         <td class="text-end tabular-nums {{ in_array($row['type'], ['salary', 'advance', 'bonus']) ? 'num-negative' : '' }}" style="font-weight: 700;">
                             {{ format_money($row['amount']) }}
                         </td>
-                        <td style="color: #64748b;">{{ $row['notes'] ?: '-' }}</td>
+                        <td style="color: #7D6B71;">{{ $row['notes'] ?: '-' }}</td>
                         <td class="text-end tabular-nums">
                             <div style="font-weight: 600;">{{ $row['date'] }}</div>
                             @if(!empty($row['time']))
-                                <div style="font-size: 8px; color: #94a3b8;">{{ $row['time'] }}</div>
+                                <div style="font-size: 8px; color: #8D7B81;">{{ $row['time'] }}</div>
                             @endif
                         </td>
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="9" class="text-center" style="padding: 12px; color: #94a3b8;">{{ __('safi.no_records') }}</td>
+                        <td colspan="9" class="text-center" style="padding: 12px; color: #8D7B81;">{{ __('safi.no_records') }}</td>
                     </tr>
                 @endforelse
             </tbody>

@@ -37,9 +37,9 @@
                 <span class="text-lg font-black text-slate-900 mt-1 block tabular-nums">{{ format_money($employee->salary) }}</span>
             </div>
 
-            <div class="p-4 rounded-xl bg-blue-50/60 border border-blue-100">
-                <span class="text-[11px] font-bold text-[#0b5497] uppercase tracking-wider block">{{ __('إجمالي الرواتب المصروفة') }}</span>
-                <span class="text-lg font-black text-[#0b5497] mt-1 block tabular-nums">{{ format_money($totalSalaries) }}</span>
+            <div class="p-4 rounded-xl bg-ocean-50/60 border border-ocean-100">
+                <span class="text-[11px] font-bold text-[#66001F] uppercase tracking-wider block">{{ __('إجمالي الرواتب المصروفة') }}</span>
+                <span class="text-lg font-black text-[#66001F] mt-1 block tabular-nums">{{ format_money($totalSalaries) }}</span>
             </div>
 
             <div class="p-4 rounded-xl bg-amber-50/60 border border-amber-100">
@@ -71,7 +71,7 @@
 
             <div>
                 <label class="block mb-1">{{ __('نوع العملية') }}</label>
-                <select name="type" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="type" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="salary">{{ __('صرف راتب شهري') }}</option>
                     <option value="advance">{{ __('سلفة مالية') }}</option>
                     <option value="bonus">{{ __('مكافأة / حافز') }}</option>
@@ -81,12 +81,12 @@
 
             <div>
                 <label class="block mb-1">{{ __('المبلغ (JOD)') }}</label>
-                <input type="number" step="0.001" name="amount" value="{{ $employee->salary }}" required placeholder="0.000" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] font-bold text-slate-900" />
+                <input type="number" step="0.001" name="amount" value="{{ $employee->salary }}" required placeholder="0.000" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] font-bold text-slate-900" />
             </div>
 
             <div>
                 <label class="block mb-1">{{ __('طريقة الدفع') }}</label>
-                <select name="payment_method" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="payment_method" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="cash">{{ __('نقداً (كاش من الصندوق)') }}</option>
                     <option value="cliq">CliQ</option>
                     <option value="cheque">{{ __('شيك بنكي') }}</option>
@@ -96,17 +96,17 @@
 
             <div>
                 <label class="block mb-1">{{ __('التاريخ') }}</label>
-                <input type="date" name="date" value="{{ date('Y-m-d') }}" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="date" name="date" value="{{ date('Y-m-d') }}" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div>
-                <button type="submit" class="w-full py-2.5 px-4 bg-[#0b5497] hover:bg-[#073b6b] text-white rounded-xl font-bold transition shadow-sm">
+                <button type="submit" class="w-full py-2.5 px-4 bg-[#66001F] hover:bg-[#52001A] text-white rounded-xl font-bold transition shadow-sm">
                     {{ __('تأكيد الصرف') }}
                 </button>
             </div>
 
             <div class="sm:col-span-2 lg:col-span-5">
-                <input type="text" name="notes" placeholder="{{ __('ملاحظات حول العملية (اختياري، مثلاً: راتب شهر نوفمبر)...') }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] font-normal" />
+                <input type="text" name="notes" placeholder="{{ __('ملاحظات حول العملية (اختياري، مثلاً: راتب شهر نوفمبر)...') }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] font-normal" />
             </div>
         </form>
     </div>

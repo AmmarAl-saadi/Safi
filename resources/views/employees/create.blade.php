@@ -19,38 +19,38 @@
 
             <div>
                 <label class="block mb-1">{{ __('اسم الموظف') }} <span class="text-rose-500">*</span></label>
-                <input type="text" name="name" value="{{ old('name') }}" required placeholder="اسم الموظف الكامل" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="text" name="name" value="{{ old('name') }}" required placeholder="اسم الموظف الكامل" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
                 @error('name') <span class="text-rose-500 text-[11px]">{{ $message }}</span> @enderror
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                     <label class="block mb-1">{{ __('المسمى الوظيفي') }}</label>
-                    <input type="text" name="job_title" value="{{ old('job_title') }}" placeholder="المسمى الوظيفي" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                    <input type="text" name="job_title" value="{{ old('job_title') }}" placeholder="المسمى الوظيفي" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
                 </div>
 
                 <div>
                     <label class="block mb-1">{{ __('رقم الهاتف') }}</label>
-                    <input type="text" name="phone" value="{{ old('phone') }}" placeholder="079XXXXXXX" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                    <input type="text" name="phone" value="{{ old('phone') }}" placeholder="079XXXXXXX" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
                 </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                     <label class="block mb-1">{{ __('الراتب الشهري الأساسي (JOD)') }} <span class="text-rose-500">*</span></label>
-                    <input type="number" step="0.001" name="salary" value="{{ old('salary', '0.000') }}" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] font-bold text-slate-900" />
+                    <input type="number" step="0.001" name="salary" value="{{ old('salary', '0.000') }}" required class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] font-bold text-slate-900" />
                     @error('salary') <span class="text-rose-500 text-[11px]">{{ $message }}</span> @enderror
                 </div>
 
                 <div>
                     <label class="block mb-1">{{ __('تاريخ التعيين') }}</label>
-                    <input type="date" name="hire_date" value="{{ old('hire_date', date('Y-m-d')) }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                    <input type="date" name="hire_date" value="{{ old('hire_date', date('Y-m-d')) }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
                 </div>
             </div>
 
             <div>
                 <label class="block mb-1">{{ __('حالة الموظف') }} <span class="text-rose-500">*</span></label>
-                <select name="status" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="status" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="active" {{ old('status') === 'active' ? 'selected' : '' }}>{{ __('على رأس عمله') }}</option>
                     <option value="on_leave" {{ old('status') === 'on_leave' ? 'selected' : '' }}>{{ __('في إجازة') }}</option>
                     <option value="terminated" {{ old('status') === 'terminated' ? 'selected' : '' }}>{{ __('منتهي العقد / متوقف') }}</option>
@@ -59,14 +59,14 @@
 
             <div>
                 <label class="block mb-1">{{ __('ملاحظات إضافية') }}</label>
-                <textarea name="notes" rows="3" placeholder="ملاحظات..." class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">{{ old('notes') }}</textarea>
+                <textarea name="notes" rows="3" placeholder="ملاحظات..." class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">{{ old('notes') }}</textarea>
             </div>
 
             <div class="pt-4 flex items-center justify-end gap-3">
                 <a href="{{ route('employees.index') }}" class="px-4 py-2 border border-slate-200 text-slate-600 rounded-xl hover:bg-slate-50 transition">
                     {{ __('إلغاء') }}
                 </a>
-                <button type="submit" class="px-6 py-2.5 bg-[#0b5497] hover:bg-[#073b6b] text-white rounded-xl font-bold shadow-md transition">
+                <button type="submit" class="px-6 py-2.5 bg-[#66001F] hover:bg-[#52001A] text-white rounded-xl font-bold shadow-md transition">
                     {{ __('حفظ الموظف') }}
                 </button>
             </div>

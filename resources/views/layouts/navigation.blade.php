@@ -5,7 +5,7 @@
             <div class="flex">
                 <!-- Brand Title -->
                 <div class="shrink-0 flex items-center">
-                    <a href="{{ route('dashboard') }}" class="text-xl font-black text-[#0b5497]">
+                    <a href="{{ route('dashboard') }}" class="text-xl font-black text-[#66001F]">
                         {{ app()->getLocale() === 'ar' ? 'صافي' : 'Safi' }}
                     </a>
                 </div>

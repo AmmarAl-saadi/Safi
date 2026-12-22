@@ -19,7 +19,7 @@
                 <label for="purchase_id" class="block font-semibold text-xs text-slate-700 uppercase tracking-wider mb-1">
                     {{ __('safi.select_purchase') }} <span class="text-rose-500">*</span>
                 </label>
-                <select name="purchase_id" id="purchase_id" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm">
+                <select name="purchase_id" id="purchase_id" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm">
                     @foreach($availablePurchases as $p)
                         <option value="{{ $p->id }}" {{ old('purchase_id', $sale->purchase_id) == $p->id ? 'selected' : '' }}>
                             {{ $p->item }}@if($p->piece_total ?? 0) — {{ __('safi.piece') }} {{ $p->piece_position }}/{{ $p->piece_total }}@if($p->invoice) ({{ __('safi.invoice') }} {{ $p->invoice->invoice_no }})@endif @endif — ({{ __('safi.purchase_price') }}: {{ format_money($p->price) }} | {{ $p->fromParty->name }} | {{ $p->date->format('Y-m-d') }})
@@ -46,7 +46,7 @@
                     <label for="price" class="block font-semibold text-xs text-slate-700 uppercase tracking-wider mb-1">
                         {{ __('safi.sale_price') }} <span class="text-rose-500">*</span>
                     </label>
-                    <input type="number" step="0.001" name="price" id="price" x-model="sellPrice" value="{{ old('price', $sale->price) }}" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm " />
+                    <input type="number" step="0.001" name="price" id="price" x-model="sellPrice" value="{{ old('price', $sale->price) }}" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm " />
                     @error('price') <p class="mt-1 text-xs text-rose-600 font-semibold">{{ $message }}</p> @enderror
                 </div>
 
@@ -54,7 +54,7 @@
                     <label for="to_party_id" class="block font-semibold text-xs text-slate-700 uppercase tracking-wider mb-1">
                         {{ __('safi.customer') }} <span class="text-rose-500">*</span>
                     </label>
-                    <select name="to_party_id" id="to_party_id" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm">
+                    <select name="to_party_id" id="to_party_id" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm">
                         @foreach($parties as $p)
                             <option value="{{ $p->id }}" {{ old('to_party_id', $sale->to_party_id) == $p->id ? 'selected' : '' }}>{{ $p->name }}</option>
                         @endforeach
@@ -68,7 +68,7 @@
                     <label for="date" class="block font-semibold text-xs text-slate-700 uppercase tracking-wider mb-1">
                         {{ __('safi.date') }} <span class="text-rose-500">*</span>
                     </label>
-                    <input type="date" name="date" id="date" value="{{ old('date', $sale->date->format('Y-m-d')) }}" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm" />
+                    <input type="date" name="date" id="date" value="{{ old('date', $sale->date->format('Y-m-d')) }}" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm" />
                     @error('date') <p class="mt-1 text-xs text-rose-600 font-semibold">{{ $message }}</p> @enderror
                 </div>
 
@@ -76,7 +76,7 @@
                     <label for="status" class="block font-semibold text-xs text-slate-700 uppercase tracking-wider mb-1">
                         {{ __('safi.status') }} <span class="text-rose-500">*</span>
                     </label>
-                    <select name="status" id="status" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm">
+                    <select name="status" id="status" required class="w-full text-sm rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm">
                         <option value="pending" {{ old('status', $sale->status->value) === 'pending' ? 'selected' : '' }}>{{ __('safi.status_pending') }}</option>
                         <option value="done" {{ old('status', $sale->status->value) === 'done' ? 'selected' : '' }}>{{ __('safi.status_done') }}</option>
                     </select>
@@ -98,11 +98,11 @@
 
                 <div class="grid grid-cols-2 gap-2 mt-2 pt-2 border-t border-emerald-200/60">
                     <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-semibold text-slate-700">
-                        <input type="radio" name="treasury_payment_method" value="cash" x-model="depositMethod" class="text-[#0b5497]">
+                        <input type="radio" name="treasury_payment_method" value="cash" x-model="depositMethod" class="text-[#66001F]">
                         <span>💵 {{ __('safi.cash') }}</span>
                     </label>
                     <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-semibold text-slate-700">
-                        <input type="radio" name="treasury_payment_method" value="cheque" x-model="depositMethod" class="text-[#0b5497]">
+                        <input type="radio" name="treasury_payment_method" value="cheque" x-model="depositMethod" class="text-[#66001F]">
                         <span>📝 {{ __('safi.cheque') }}</span>
                     </label>
                 </div>
@@ -123,7 +123,7 @@
                 <label for="notes" class="block font-semibold text-xs text-slate-700 uppercase tracking-wider mb-1">
                     {{ __('safi.notes') }}
                 </label>
-                <textarea name="notes" id="notes" rows="3" class="w-full text-sm rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm">{{ old('notes', $sale->notes) }}</textarea>
+                <textarea name="notes" id="notes" rows="3" class="w-full text-sm rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm">{{ old('notes', $sale->notes) }}</textarea>
                 @error('notes') <p class="mt-1 text-xs text-rose-600 font-semibold">{{ $message }}</p> @enderror
             </div>
 
@@ -131,7 +131,7 @@
                 <a href="{{ route('sales.index') }}" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50">
                     {{ __('safi.cancel') }}
                 </a>
-                <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#0b5497] hover:bg-[#073b6b] text-xs font-bold text-white shadow-sm transition">
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#66001F] hover:bg-[#52001A] text-xs font-bold text-white shadow-sm transition">
                     {{ __('safi.save') }}
                 </button>
             </div>

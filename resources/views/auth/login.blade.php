@@ -36,7 +36,7 @@
         </div>
 
         <div class="pt-2">
-            <button type="submit" class="w-full inline-flex justify-center items-center px-4 py-3 bg-[#0b5497] hover:bg-[#073b6b] text-white text-sm font-bold rounded-xl shadow-md transition duration-150">
+            <button type="submit" class="w-full inline-flex justify-center items-center px-4 py-3 bg-[#66001F] hover:bg-[#52001A] text-white text-sm font-bold rounded-xl shadow-md transition duration-150">
                 {{ __('safi.login') }}
             </button>
         </div>

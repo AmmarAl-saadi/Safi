@@ -9,7 +9,7 @@
             <div class="flex flex-wrap items-center gap-3">
                 <div class="flex items-center gap-2">
                     <label class="text-xs font-bold text-slate-700 whitespace-nowrap">{{ __('safi.select_date') }}:</label>
-                    <input type="date" name="date" value="{{ $dateInput }}" onchange="this.form.submit()" class="text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497] shadow-sm" />
+                    <input type="date" name="date" value="{{ $dateInput }}" onchange="this.form.submit()" class="text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F] shadow-sm" />
                 </div>
 
                 <div class="h-5 w-px bg-slate-200 hidden sm:block"></div>
@@ -18,30 +18,30 @@
                 <div class="flex flex-wrap items-center gap-2 text-xs font-bold text-slate-700">
                     <span class="text-slate-400 font-semibold whitespace-nowrap">{{ app()->getLocale() === 'ar' ? 'عرض الأقسام:' : 'Show Sections:' }}</span>
                     
-                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('purchases', $sections) ? 'border-[#0b5497] text-[#0b5497]' : 'text-slate-500' }}">
-                        <input type="checkbox" name="sections[]" value="purchases" {{ in_array('purchases', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#0b5497] focus:ring-[#0b5497]">
+                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('purchases', $sections) ? 'border-[#66001F] text-[#66001F]' : 'text-slate-500' }}">
+                        <input type="checkbox" name="sections[]" value="purchases" {{ in_array('purchases', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#66001F] focus:ring-[#66001F]">
                         <span>{{ __('safi.purchases') }}</span>
                     </label>
 
-                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('sales', $sections) ? 'border-[#0b5497] text-[#0b5497]' : 'text-slate-500' }}">
-                        <input type="checkbox" name="sections[]" value="sales" {{ in_array('sales', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#0b5497] focus:ring-[#0b5497]">
+                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('sales', $sections) ? 'border-[#66001F] text-[#66001F]' : 'text-slate-500' }}">
+                        <input type="checkbox" name="sections[]" value="sales" {{ in_array('sales', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#66001F] focus:ring-[#66001F]">
                         <span>{{ __('safi.sales') }}</span>
                     </label>
 
-                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('expenses', $sections) ? 'border-[#0b5497] text-[#0b5497]' : 'text-slate-500' }}">
-                        <input type="checkbox" name="sections[]" value="expenses" {{ in_array('expenses', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#0b5497] focus:ring-[#0b5497]">
+                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('expenses', $sections) ? 'border-[#66001F] text-[#66001F]' : 'text-slate-500' }}">
+                        <input type="checkbox" name="sections[]" value="expenses" {{ in_array('expenses', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#66001F] focus:ring-[#66001F]">
                         <span>{{ __('safi.expenses') }}</span>
                     </label>
 
-                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('incomes', $sections) ? 'border-[#0b5497] text-[#0b5497]' : 'text-slate-500' }}">
-                        <input type="checkbox" name="sections[]" value="incomes" {{ in_array('incomes', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#0b5497] focus:ring-[#0b5497]">
+                    <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer whitespace-nowrap {{ in_array('incomes', $sections) ? 'border-[#66001F] text-[#66001F]' : 'text-slate-500' }}">
+                        <input type="checkbox" name="sections[]" value="incomes" {{ in_array('incomes', $sections) ? 'checked' : '' }} onchange="this.form.submit()" class="rounded border-slate-300 text-[#66001F] focus:ring-[#66001F]">
                         <span>{{ __('safi.other_incomes') }}</span>
                     </label>
                 </div>
             </div>
 
             <div class="flex items-center gap-2 self-start md:self-auto flex-shrink-0">
-                <button type="button" id="btnDownloadPdf" onclick="downloadExecutivePdf()" style="background-color: #0b5497 !important; color: #ffffff !important;" class="inline-flex items-center gap-1.5 px-4 py-2 hover:bg-[#073b6b] text-white text-xs font-bold rounded-xl shadow-sm transition cursor-pointer">
+                <button type="button" id="btnDownloadPdf" onclick="downloadExecutivePdf()" style="background-color: #66001F !important; color: #ffffff !important;" class="inline-flex items-center gap-1.5 px-4 py-2 hover:bg-[#52001A] text-white text-xs font-bold rounded-xl shadow-sm transition cursor-pointer">
                     <svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/>
                     </svg>
@@ -63,7 +63,7 @@
 
             <!-- Centered Date Headline -->
             <div class="text-center">
-                <span class="inline-block text-sm font-black text-[#0b5497] bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full shadow-sm">
+                <span class="inline-block text-sm font-black text-[#66001F] bg-ocean-50 border border-ocean-200 px-4 py-1.5 rounded-full shadow-sm">
                     {{ $dateInput }}
                 </span>
             </div>

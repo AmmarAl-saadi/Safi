@@ -4,7 +4,7 @@
     </x-slot>
 
     <!-- Welcome & Net Profit Executive Header (Solid Executive Card matching FaceAttend) -->
-    <div class="mb-6 p-6 rounded-2xl bg-[#0b5497] text-white border border-[#073b6b] shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+    <div class="mb-6 p-6 rounded-2xl bg-[#66001F] text-white border border-[#52001A] shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
             <span class="inline-block px-3 py-1 rounded-md text-xs font-bold bg-white/10 text-white mb-2">
                 {{ __('safi.current_month_summary') }} ({{ $monthlyReport->periodTitle }})
@@ -12,24 +12,24 @@
             <h2 class="text-2xl font-black text-white tracking-tight">
                 {{ __('safi.welcome_back') }}، {{ Auth::user()->name }}
             </h2>
-            <p class="text-xs text-blue-100/90 mt-1 max-w-xl font-medium">
+            <p class="text-xs text-ocean-100/90 mt-1 max-w-xl font-medium">
                 {{ __('safi.tagline') }}
             </p>
         </div>
 
         <div class="flex items-center gap-3">
             <a href="{{ route('treasury.index') }}" class="text-start md:text-end bg-white/10 hover:bg-white/15 p-3.5 px-4 rounded-xl border border-white/10 transition block">
-                <span class="text-[11px] text-blue-200 block font-semibold">{{ __('safi.treasury_balance') }}</span>
+                <span class="text-[11px] text-ocean-200 block font-semibold">{{ __('safi.treasury_balance') }}</span>
                 <span class="text-xl font-black tracking-tight text-white whitespace-nowrap block">
                     {{ format_money($treasuryBalance) }}
                 </span>
-                <span class="text-[10px] text-blue-200/90 font-medium block mt-0.5">
+                <span class="text-[10px] text-ocean-200/90 font-medium block mt-0.5">
                     {{ app()->getLocale() === 'ar' ? 'كاش الصندوق الفعلي' : 'Available Cash' }}
                 </span>
             </a>
 
-            <div class="text-start md:text-end bg-[#073b6b] p-3.5 px-5 rounded-xl border border-white/10 shadow-inner">
-                <span class="text-[11px] text-blue-200 block font-semibold">{{ __('safi.net_profit') }}</span>
+            <div class="text-start md:text-end bg-[#52001A] p-3.5 px-5 rounded-xl border border-white/10 shadow-inner">
+                <span class="text-[11px] text-ocean-200 block font-semibold">{{ __('safi.net_profit') }}</span>
                 <span class="text-2xl font-black tracking-tight text-white whitespace-nowrap block">
                     {{ format_money($monthlyReport->netProfit) }}
                 </span>
@@ -70,7 +70,7 @@
         <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col">
             <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
                 <h3 class="text-sm font-bold text-slate-800">{{ __('safi.sales_vs_expenses') }}</h3>
-                <a href="{{ route('reports.monthly') }}" class="text-xs text-[#0b5497] font-bold hover:underline">
+                <a href="{{ route('reports.monthly') }}" class="text-xs text-[#66001F] font-bold hover:underline">
                     {{ __('safi.reports_monthly') }}
                 </a>
             </div>
@@ -84,9 +84,9 @@
             <div>
                 <h3 class="text-sm font-bold text-slate-800 mb-3 pb-2 border-b border-slate-100">{{ __('safi.actions') }}</h3>
                 <div class="grid grid-cols-1 gap-2.5">
-                    <a href="{{ route('treasury.create') }}" class="flex items-center justify-between p-3 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#0b5497] border border-blue-200 transition font-bold text-xs">
+                    <a href="{{ route('treasury.create') }}" class="flex items-center justify-between p-3 rounded-xl bg-ocean-50 hover:bg-ocean-100 text-[#66001F] border border-ocean-200 transition font-bold text-xs">
                         <span>{{ __('safi.new_treasury_transaction') }}</span>
-                        <span class="text-[#0b5497] font-normal">→</span>
+                        <span class="text-[#66001F] font-normal">→</span>
                     </a>
                     <a href="{{ route('purchases.create') }}" class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 border border-slate-200 transition font-bold text-xs">
                         <span>{{ __('safi.new_purchase') }}</span>
@@ -192,7 +192,7 @@
                             {
                                 label: '{{ __('safi.purchases') }}',
                                 data: chartData.purchases,
-                                backgroundColor: '#1e293b', // Deep Charcoal / Slate for Purchases
+                                backgroundColor: '#3D0012', // Deep Charcoal / Slate for Purchases
                                 borderWidth: 0,
                                 borderRadius: 0,
                             },
@@ -261,7 +261,7 @@
                             },
                             y: {
                                 grid: { 
-                                    color: '#e2e8f0',
+                                    color: '#E9E0CE',
                                     drawBorder: false
                                 },
                                 ticks: { 

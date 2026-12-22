@@ -17,20 +17,20 @@
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="bg-[#fffef9] font-sans antialiased text-slate-800">
+<body class="bg-[#FEFCEF] font-sans antialiased text-slate-800">
     <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 px-4">
         <!-- Lang switcher -->
         <div class="mb-4 flex items-center bg-white rounded-xl p-1 border border-slate-200 text-xs font-semibold shadow-sm">
-            <a href="{{ route('locale.switch', 'ar') }}" class="px-3 py-1 rounded-lg transition {{ app()->getLocale() === 'ar' ? 'bg-[#0b5497] text-white shadow-sm' : 'text-slate-600 hover:text-slate-900' }}">
+            <a href="{{ route('locale.switch', 'ar') }}" class="px-3 py-1 rounded-lg transition {{ app()->getLocale() === 'ar' ? 'bg-[#66001F] text-white shadow-sm' : 'text-slate-600 hover:text-slate-900' }}">
                 عربي
             </a>
-            <a href="{{ route('locale.switch', 'en') }}" class="px-3 py-1 rounded-lg transition {{ app()->getLocale() === 'en' ? 'bg-[#0b5497] text-white shadow-sm' : 'text-slate-600 hover:text-slate-900' }}">
+            <a href="{{ route('locale.switch', 'en') }}" class="px-3 py-1 rounded-lg transition {{ app()->getLocale() === 'en' ? 'bg-[#66001F] text-white shadow-sm' : 'text-slate-600 hover:text-slate-900' }}">
                 English
             </a>
         </div>
 
         <div class="text-center mb-6">
-            <h1 class="text-3xl font-black text-[#0b5497] tracking-tight">
+            <h1 class="text-3xl font-black text-[#66001F] tracking-tight">
                 {{ app()->getLocale() === 'ar' ? 'صافي' : 'Safi' }}
             </h1>
             <p class="mt-1 text-xs text-slate-500 font-semibold">

@@ -93,7 +93,7 @@
                 <div class="space-y-3.5 max-w-xl">
                     <div class="flex items-center gap-3">
                         <span class="text-sm font-bold text-slate-700">{{ app()->getLocale() === 'ar' ? 'بيانات العميل (فاتورة البيع)' : 'Bill To' }}</span>
-                        <a href="{{ route('parties.create') }}" class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold text-white bg-[#00bcd4] hover:bg-[#00acc1] transition shadow-xs">
+                        <a href="{{ route('parties.create') }}" class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold text-white bg-[#7F0A2B] hover:bg-[#66001F] transition shadow-xs">
                             <span>+</span>
                             <span>{{ app()->getLocale() === 'ar' ? 'إضافة عميل جديد' : 'Add Client' }}</span>
                         </a>
@@ -104,11 +104,11 @@
                         <label class="block text-xs font-bold text-slate-600 mb-1">
                             {{ app()->getLocale() === 'ar' ? 'اسم العميل (المباع إليه)' : 'Search Client' }} <span class="text-rose-500">*</span>
                         </label>
-                        <input type="text" name="to_party_name" x-model="customerQuery" @focus="customerOpen = true" @input="customerOpen = true" required placeholder="{{ app()->getLocale() === 'ar' ? 'اكتب اسم العميل للبحث أو الاختيار...' : 'Enter Customer Name or Mobile Number to search' }}" autocomplete="off" class="w-full text-xs rounded-lg border-slate-300 focus:border-[#00bcd4] focus:ring-[#00bcd4] shadow-2xs py-2 px-3 text-slate-800 font-semibold" />
+                        <input type="text" name="to_party_name" x-model="customerQuery" @focus="customerOpen = true" @input="customerOpen = true" required placeholder="{{ app()->getLocale() === 'ar' ? 'اكتب اسم العميل للبحث أو الاختيار...' : 'Enter Customer Name or Mobile Number to search' }}" autocomplete="off" class="w-full text-xs rounded-lg border-slate-300 focus:border-[#7F0A2B] focus:ring-[#7F0A2B] shadow-2xs py-2 px-3 text-slate-800 font-semibold" />
                         
                         <div x-show="customerOpen && parties.filter(p => p.toLowerCase().includes(customerQuery.toLowerCase())).length > 0" class="absolute z-50 w-full mt-1 bg-white border border-slate-200 rounded-lg shadow-xl custom-scroll-menu" style="display: none; max-height: 220px; overflow-y: scroll !important; padding: 4px; box-sizing: border-box;">
                             <template x-for="name in parties.filter(p => p.toLowerCase().includes(customerQuery.toLowerCase()))" :key="name">
-                                <div @click="customerQuery = name; customerOpen = false" class="custom-scroll-item px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-cyan-50 hover:text-[#00acc1] cursor-pointer transition border-b border-slate-50 last:border-0 flex items-center justify-between">
+                                <div @click="customerQuery = name; customerOpen = false" class="custom-scroll-item px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-ocean-50 hover:text-[#66001F] cursor-pointer transition border-b border-slate-50 last:border-0 flex items-center justify-between">
                                     <span x-text="name"></span>
                                     <span class="text-[10px] text-slate-400">{{ app()->getLocale() === 'ar' ? 'عميل' : 'Customer' }}</span>
                                 </div>
@@ -122,64 +122,64 @@
                     <div class="overflow-x-auto">
                         <table class="w-full text-start text-xs border-collapse">
                             <thead>
-                                <tr style="background-color: #00bcd4 !important;" class="text-white font-black text-center text-xs">
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 12px !important;" class="text-start font-black border-r rtl:border-l rtl:border-r-0 border-white/20 min-w-[320px]">
+                                <tr style="background-color: #7F0A2B !important;" class="text-white font-black text-center text-xs">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 12px !important;" class="text-start font-black border-r rtl:border-l rtl:border-r-0 border-white/20 min-w-[320px]">
                                         {{ app()->getLocale() === 'ar' ? 'اختيار القطعة من المخزن' : 'Item Name' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-24">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-24">
                                         {{ app()->getLocale() === 'ar' ? 'الكمية' : 'Quantity' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-32">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-32">
                                         {{ app()->getLocale() === 'ar' ? 'سعر البيع' : 'Sale Rate' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-24">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-24">
                                         {{ app()->getLocale() === 'ar' ? 'الضريبة (%)' : 'Tax(%)' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-28">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-28">
                                         {{ app()->getLocale() === 'ar' ? 'الضريبة' : 'Tax' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-32">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-32">
                                         {{ app()->getLocale() === 'ar' ? 'الخصم' : 'Discount' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-32">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black border-r rtl:border-l rtl:border-r-0 border-white/20 w-32">
                                         {{ app()->getLocale() === 'ar' ? 'المجموع' : 'Amount' }}
                                     </th>
-                                    <th style="background-color: #00bcd4 !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black w-16">
+                                    <th style="background-color: #7F0A2B !important; color: #ffffff !important; padding: 10px 8px !important;" class="font-black w-16">
                                         {{ app()->getLocale() === 'ar' ? 'إجراء' : 'Action' }}
                                     </th>
                                 </tr>
                             </thead>
                             <tbody class="divide-y divide-slate-200 bg-white">
                                 <template x-for="(row, index) in rows" :key="index">
-                                    <tr class="hover:bg-cyan-50/20 transition">
+                                    <tr class="hover:bg-ocean-50/20 transition">
                                         <!-- Item Select from stock & Discreet Compact Description Sub-row -->
                                         <td class="p-2.5 align-top">
-                                            <div class="rounded-lg border border-slate-300 focus-within:border-[#00bcd4] focus-within:ring-1 focus-within:ring-[#00bcd4]/30 bg-white shadow-2xs overflow-hidden transition" style="border: 1px solid #cbd5e1 !important; border-radius: 8px !important;">
-                                                <select :name="'items[' + index + '][purchase_id]'" x-model="row.purchase_id" @change="onRowSelectChange(index)" required style="border: none !important; box-shadow: none !important; min-width: 100% !important; width: 100% !important; padding: 7px 10px !important; font-size: 13px !important; font-weight: 700 !important; background: transparent !important; margin: 0 !important; border-radius: 0 !important; outline: none !important; color: #1e293b !important;">
+                                            <div class="rounded-lg border border-slate-300 focus-within:border-[#7F0A2B] focus-within:ring-1 focus-within:ring-[#7F0A2B]/30 bg-white shadow-2xs overflow-hidden transition" style="border: 1px solid #D8CBB4 !important; border-radius: 8px !important;">
+                                                <select :name="'items[' + index + '][purchase_id]'" x-model="row.purchase_id" @change="onRowSelectChange(index)" required style="border: none !important; box-shadow: none !important; min-width: 100% !important; width: 100% !important; padding: 7px 10px !important; font-size: 13px !important; font-weight: 700 !important; background: transparent !important; margin: 0 !important; border-radius: 0 !important; outline: none !important; color: #3D0012 !important;">
                                                     <option value="">-- {{ app()->getLocale() === 'ar' ? 'اختر القطعة من المخزن' : 'Select Item from Warehouse' }} --</option>
                                                     <template x-for="p in availablePurchases" :key="p.id">
                                                         <option :value="p.id" x-text="p.label + ' (تكلفة: ' + p.cost.toFixed(3) + ' JOD | مورد: ' + p.supplier_name + ')'"></option>
                                                     </template>
                                                 </select>
-                                                <div style="border-top: 1px dashed #e2e8f0 !important; background-color: #f8fafc !important; padding: 3px 10px !important;">
-                                                    <input type="text" :name="'items[' + index + '][description]'" x-model="row.description" placeholder="{{ app()->getLocale() === 'ar' ? 'وصف أو ملاحظة على البيع (اختياري)...' : 'Sale notes / description (Optional)' }}" style="border: none !important; box-shadow: none !important; min-width: 0 !important; width: 100% !important; padding: 2px 0 !important; font-size: 10.5px !important; color: #64748b !important; background: transparent !important; margin: 0 !important; border-radius: 0 !important; outline: none !important;" />
+                                                <div style="border-top: 1px dashed #E9E0CE !important; background-color: #FEFCEF !important; padding: 3px 10px !important;">
+                                                    <input type="text" :name="'items[' + index + '][description]'" x-model="row.description" placeholder="{{ app()->getLocale() === 'ar' ? 'وصف أو ملاحظة على البيع (اختياري)...' : 'Sale notes / description (Optional)' }}" style="border: none !important; box-shadow: none !important; min-width: 0 !important; width: 100% !important; padding: 2px 0 !important; font-size: 10.5px !important; color: #7D6B71 !important; background: transparent !important; margin: 0 !important; border-radius: 0 !important; outline: none !important;" />
                                                 </div>
                                             </div>
                                         </td>
 
                                         <!-- Quantity -->
                                         <td class="p-3 align-top text-center">
-                                            <input type="number" min="1" step="1" :name="'items[' + index + '][quantity]'" x-model="row.quantity" placeholder="1" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 font-bold text-slate-800 focus:border-[#00bcd4] focus:ring-2 focus:ring-[#00bcd4]/20 shadow-2xs" />
+                                            <input type="number" min="1" step="1" :name="'items[' + index + '][quantity]'" x-model="row.quantity" placeholder="1" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 font-bold text-slate-800 focus:border-[#7F0A2B] focus:ring-2 focus:ring-[#7F0A2B]/20 shadow-2xs" />
                                         </td>
 
                                         <!-- Rate -->
                                         <td class="p-3 align-top text-center">
-                                            <input type="number" step="0.001" min="0" :name="'items[' + index + '][price]'" x-model="row.rate" required placeholder="0.000" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 font-bold text-emerald-700 focus:border-[#00bcd4] focus:ring-2 focus:ring-[#00bcd4]/20 shadow-2xs" />
+                                            <input type="number" step="0.001" min="0" :name="'items[' + index + '][price]'" x-model="row.rate" required placeholder="0.000" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 font-bold text-emerald-700 focus:border-[#7F0A2B] focus:ring-2 focus:ring-[#7F0A2B]/20 shadow-2xs" />
                                         </td>
 
                                         <!-- Tax(%) -->
                                         <td class="p-3 align-top text-center">
-                                            <input type="number" step="0.1" min="0" :name="'items[' + index + '][tax_percent]'" x-model="row.taxPercent" placeholder="0" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 font-semibold text-slate-700 focus:border-[#00bcd4] focus:ring-2 focus:ring-[#00bcd4]/20 shadow-2xs" />
+                                            <input type="number" step="0.1" min="0" :name="'items[' + index + '][tax_percent]'" x-model="row.taxPercent" placeholder="0" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 font-semibold text-slate-700 focus:border-[#7F0A2B] focus:ring-2 focus:ring-[#7F0A2B]/20 shadow-2xs" />
                                         </td>
 
                                         <!-- Tax (Calculated Value) -->
@@ -190,7 +190,7 @@
                                         <!-- Discount -->
                                         <td class="p-3 align-top text-center">
                                             <div class="relative">
-                                                <input type="number" step="0.001" min="0" :name="'items[' + index + '][discount]'" x-model="row.discount" placeholder="0" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 ltr:pr-6 rtl:pl-6 font-semibold text-slate-700 focus:border-[#00bcd4] focus:ring-2 focus:ring-[#00bcd4]/20 shadow-2xs" />
+                                                <input type="number" step="0.001" min="0" :name="'items[' + index + '][discount]'" x-model="row.discount" placeholder="0" class="w-full text-xs text-center rounded-lg border-slate-300 py-2.5 px-1 ltr:pr-6 rtl:pl-6 font-semibold text-slate-700 focus:border-[#7F0A2B] focus:ring-2 focus:ring-[#7F0A2B]/20 shadow-2xs" />
                                                 <span class="absolute ltr:right-2 rtl:left-2 top-2.5 text-[10px] text-slate-400 font-black">JD</span>
                                             </div>
                                         </td>
@@ -234,7 +234,7 @@
                             <label class="block text-xs font-bold text-slate-600 mb-1">
                                 {{ __('safi.payment_method') }} <span class="text-rose-500">*</span>
                             </label>
-                            <select name="payment_method" x-model="payMethod" class="w-full text-xs rounded-lg border-slate-300 bg-white py-2 px-3 shadow-2xs text-slate-800 font-semibold focus:border-[#00bcd4] focus:ring-[#00bcd4]">
+                            <select name="payment_method" x-model="payMethod" class="w-full text-xs rounded-lg border-slate-300 bg-white py-2 px-3 shadow-2xs text-slate-800 font-semibold focus:border-[#7F0A2B] focus:ring-[#7F0A2B]">
                                 <option value="cash">💵 {{ __('safi.cash') }} (للصندوق)</option>
                                 <option value="cliq">⚡ {{ __('safi.cliq') }} (للصندوق)</option>
                                 <option value="cheque">📝 {{ __('safi.cheque') }} (شيك للصندوق)</option>
@@ -246,7 +246,7 @@
                             <label class="block text-xs font-bold text-slate-600 mb-1">
                                 {{ app()->getLocale() === 'ar' ? 'ملاحظات الفاتورة' : 'Invoice Notes' }}
                             </label>
-                            <textarea name="invoice_notes" x-model="invoiceNotes" rows="2" placeholder="{{ app()->getLocale() === 'ar' ? 'اكتب ملاحظات عامة حول الفاتورة...' : 'Enter notes for this invoice...' }}" class="w-full text-xs rounded-lg border-slate-300 bg-white py-2 px-3 shadow-2xs text-slate-800 font-medium focus:border-[#00bcd4] focus:ring-[#00bcd4] resize-none" style="min-width: 100% !important; border: 1px solid #cbd5e1 !important; border-radius: 8px !important;"></textarea>
+                            <textarea name="invoice_notes" x-model="invoiceNotes" rows="2" placeholder="{{ app()->getLocale() === 'ar' ? 'اكتب ملاحظات عامة حول الفاتورة...' : 'Enter notes for this invoice...' }}" class="w-full text-xs rounded-lg border-slate-300 bg-white py-2 px-3 shadow-2xs text-slate-800 font-medium focus:border-[#7F0A2B] focus:ring-[#7F0A2B] resize-none" style="min-width: 100% !important; border: 1px solid #D8CBB4 !important; border-radius: 8px !important;"></textarea>
                         </div>
                     </div>
 
@@ -268,7 +268,7 @@
                         </div>
 
                         <div class="pt-3 flex flex-wrap items-center justify-end gap-2">
-                            <button type="submit" style="background-color: #0b5497 !important; color: #ffffff !important; border: 1px solid #073b6b !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; padding: 10px 24px !important; border-radius: 8px !important; font-weight: 800 !important; font-size: 13px !important; box-shadow: 0 2px 8px rgba(11, 84, 151, 0.35) !important; cursor: pointer !important;">
+                            <button type="submit" style="background-color: #66001F !important; color: #ffffff !important; border: 1px solid #52001A !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important; padding: 10px 24px !important; border-radius: 8px !important; font-weight: 800 !important; font-size: 13px !important; box-shadow: 0 2px 8px rgba(11, 84, 151, 0.35) !important; cursor: pointer !important;">
                                 <svg style="width: 16px; height: 16px; flex-shrink: 0;" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                                 <span>{{ app()->getLocale() === 'ar' ? 'حفظ الفاتورة (Save)' : 'Save Invoice' }}</span>
                             </button>
@@ -282,12 +282,12 @@
         <form x-show="showSearch" x-transition method="GET" action="{{ route('sales.index') }}" class="p-4 bg-slate-50 rounded-2xl border border-slate-200/80 shadow-2xs grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-3 items-end" style="display: none;">
             <div>
                 <label class="block text-[10px] font-bold text-slate-500 uppercase mb-1">{{ __('safi.search') }}</label>
-                <input type="text" name="search" value="{{ $search }}" placeholder="{{ __('safi.purchase_item') }}..." class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="text" name="search" value="{{ $search }}" placeholder="{{ __('safi.purchase_item') }}..." class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div>
                 <label class="block text-[10px] font-bold text-slate-500 uppercase mb-1">{{ __('safi.customer') }}</label>
-                <select name="to_party_id" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="to_party_id" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="">{{ __('safi.all') }}</option>
                     @foreach($parties as $p)
                         <option value="{{ $p->id }}" {{ $partyId == $p->id ? 'selected' : '' }}>{{ $p->name }}</option>
@@ -297,7 +297,7 @@
 
             <div>
                 <label class="block text-[10px] font-bold text-slate-500 uppercase mb-1">{{ __('safi.status') }}</label>
-                <select name="status" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="status" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="">{{ __('safi.all') }}</option>
                     <option value="pending" {{ $status === 'pending' ? 'selected' : '' }}>{{ __('safi.status_pending') }}</option>
                     <option value="done" {{ $status === 'done' ? 'selected' : '' }}>{{ __('safi.status_done') }}</option>
@@ -306,12 +306,12 @@
 
             <div>
                 <label class="block text-[10px] font-bold text-slate-500 uppercase mb-1">{{ __('safi.date_from') }}</label>
-                <input type="date" name="date_from" value="{{ $dateFrom }}" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="date" name="date_from" value="{{ $dateFrom }}" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div>
                 <label class="block text-[10px] font-bold text-slate-500 uppercase mb-1">{{ __('safi.date_to') }}</label>
-                <input type="date" name="date_to" value="{{ $dateTo }}" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="date" name="date_to" value="{{ $dateTo }}" class="w-full text-xs rounded-xl border-slate-300 bg-white focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div class="flex items-center gap-2">
@@ -370,7 +370,7 @@
                             </td>
                             <td class="px-4 py-3.5 font-semibold text-slate-800">
                                 @if($s->toParty)
-                                    <a href="{{ route('parties.show', $s->toParty) }}" class="hover:text-[#0b5497] hover:underline">
+                                    <a href="{{ route('parties.show', $s->toParty) }}" class="hover:text-[#66001F] hover:underline">
                                         {{ $s->toParty->name }}
                                     </a>
                                 @else
@@ -386,7 +386,7 @@
                                             💵 {{ __('safi.paid_via_cash') }}
                                         </span>
                                     @else
-                                        <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-semibold bg-blue-50 text-blue-700 border border-blue-200 mt-0.5" title="رقم الشيك: {{ $s->treasuryTransaction->cheque_number }}">
+                                        <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-semibold bg-ocean-50 text-ocean-700 border border-ocean-200 mt-0.5" title="رقم الشيك: {{ $s->treasuryTransaction->cheque_number }}">
                                             📝 {{ __('safi.paid_via_cheque') }} #{{ $s->treasuryTransaction->cheque_number }}
                                         </span>
                                     @endif
@@ -417,7 +417,7 @@
                             </td>
                             <td class="px-4 py-3.5 text-end whitespace-nowrap">
                                 <div class="inline-flex items-center gap-1 justify-end">
-                                    <a href="{{ route('sales.edit', $s) }}" class="p-1.5 text-slate-400 hover:text-blue-700 rounded-lg hover:bg-slate-100 transition" title="{{ __('safi.edit') }}">
+                                    <a href="{{ route('sales.edit', $s) }}" class="p-1.5 text-slate-400 hover:text-ocean-700 rounded-lg hover:bg-slate-100 transition" title="{{ __('safi.edit') }}">
                                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                     </a>
 
@@ -456,15 +456,15 @@
             height: 8px !important;
         }
         .erp-dropdown-scroll::-webkit-scrollbar-track {
-            background: #f1f5f9 !important;
+            background: #F8F3E2 !important;
             border-radius: 6px !important;
         }
         .erp-dropdown-scroll::-webkit-scrollbar-thumb {
-            background: #00bcd4 !important;
+            background: #7F0A2B !important;
             border-radius: 6px !important;
         }
         .erp-dropdown-scroll::-webkit-scrollbar-thumb:hover {
-            background: #00acc1 !important;
+            background: #66001F !important;
         }
     </style>
 </x-app-layout>

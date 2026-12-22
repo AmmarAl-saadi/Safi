@@ -6,16 +6,16 @@
     <!-- Top KPI Cards (Comprehensive Treasury Liquidity View) -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
         <!-- 1. Main Cash Balance -->
-        <div class="p-5 rounded-2xl bg-[#0b5497] text-white border border-[#073b6b] shadow-sm flex flex-col justify-between">
+        <div class="p-5 rounded-2xl bg-[#66001F] text-white border border-[#52001A] shadow-sm flex flex-col justify-between">
             <div>
-                <span class="text-xs text-blue-200 uppercase font-bold tracking-wider block">
+                <span class="text-xs text-ocean-200 uppercase font-bold tracking-wider block">
                     {{ __('safi.treasury_balance') }}
                 </span>
                 <span class="text-2xl font-black mt-2 block tracking-tight">
                     {{ format_money($currentBalance) }}
                 </span>
             </div>
-            <div class="mt-3 text-[11px] text-blue-100 flex items-center justify-between border-t border-white/10 pt-2 font-medium">
+            <div class="mt-3 text-[11px] text-ocean-100 flex items-center justify-between border-t border-white/10 pt-2 font-medium">
                 <span>{{ __('safi.cash') }}</span>
                 <span class="font-bold">{{ app()->getLocale() === 'ar' ? 'جاهز للشراء فوراً' : 'Ready to spend' }}</span>
             </div>
@@ -56,7 +56,7 @@
         <!-- 4. Market Commitments (Pending Cheques In & Out) -->
         <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
             <div>
-                <span class="text-xs text-indigo-700 uppercase font-bold tracking-wider block">
+                <span class="text-xs text-ocean-700 uppercase font-bold tracking-wider block">
                     {{ __('safi.treasury_pending_commitments') }}
                 </span>
                 <div class="mt-2 flex items-baseline gap-2">
@@ -69,7 +69,7 @@
             <div class="mt-3 text-[11px] text-slate-500 border-t border-slate-100 pt-2 font-medium flex items-center justify-between">
                 <span class="text-amber-700 font-bold">لنا: {{ format_money($pendingChequesIn) }}</span>
                 <span class="text-slate-300">|</span>
-                <span class="text-indigo-700 font-bold">علينا: {{ format_money($pendingChequesOut) }}</span>
+                <span class="text-ocean-700 font-bold">علينا: {{ format_money($pendingChequesOut) }}</span>
             </div>
         </div>
     </div>
@@ -81,7 +81,7 @@
                 {{ __('safi.treasury_title') }}
             </h2>
 
-            <a href="{{ route('treasury.create') }}" class="inline-flex items-center gap-2 px-4 py-2.5 bg-[#0b5497] hover:bg-[#073b6b] text-white text-xs font-bold rounded-xl shadow-sm transition">
+            <a href="{{ route('treasury.create') }}" class="inline-flex items-center gap-2 px-4 py-2.5 bg-[#66001F] hover:bg-[#52001A] text-white text-xs font-bold rounded-xl shadow-sm transition">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
                 {{ __('safi.new_treasury_transaction') }}
             </a>
@@ -90,7 +90,7 @@
         <form method="GET" action="{{ route('treasury.index') }}" class="p-4 bg-white rounded-2xl border border-slate-200 shadow-sm grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-3 items-end">
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.transaction_type') }}</label>
-                <select name="type" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="type" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="">{{ __('safi.all') }}</option>
                     <option value="in" {{ $type === 'in' ? 'selected' : '' }}>{{ __('safi.deposit') }}</option>
                     <option value="out" {{ $type === 'out' ? 'selected' : '' }}>{{ __('safi.withdraw') }}</option>
@@ -99,7 +99,7 @@
 
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.payment_method') }}</label>
-                <select name="payment_method" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="payment_method" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="">{{ __('safi.all') }}</option>
                     <option value="cash" {{ $paymentMethod === 'cash' ? 'selected' : '' }}>{{ __('safi.cash') }}</option>
                     <option value="cheque" {{ $paymentMethod === 'cheque' ? 'selected' : '' }}>{{ __('safi.cheque') }}</option>
@@ -108,7 +108,7 @@
 
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.status') }}</label>
-                <select name="status" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]">
+                <select name="status" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]">
                     <option value="">{{ __('safi.all') }}</option>
                     <option value="completed" {{ $status === 'completed' ? 'selected' : '' }}>{{ __('safi.collected') }}</option>
                     <option value="pending" {{ $status === 'pending' ? 'selected' : '' }}>{{ __('safi.under_collection') }}</option>
@@ -117,7 +117,7 @@
 
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.date') }}</label>
-                <input type="date" name="date_from" value="{{ $dateFrom }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="date" name="date_from" value="{{ $dateFrom }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div class="flex items-center gap-2">
@@ -181,7 +181,7 @@
                                     </span>
                                 @else
                                     <div class="space-y-0.5">
-                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-ocean-50 text-ocean-700 border border-ocean-200">
                                             {{ __('safi.cheque') }} #{{ $item->cheque_number }}
                                         </span>
                                         @if($item->cheque_due_date)

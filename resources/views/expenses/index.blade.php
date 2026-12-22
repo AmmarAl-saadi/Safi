@@ -11,7 +11,7 @@
                 <span class="text-rose-600 font-extrabold text-base">{{ format_money($totalAmount) }}</span>
             </h2>
 
-            <a href="{{ route('expenses.create') }}" class="inline-flex items-center gap-2 px-4 py-2.5 bg-[#0b5497] hover:bg-[#073b6b] text-white text-xs font-bold rounded-xl shadow-sm transition">
+            <a href="{{ route('expenses.create') }}" class="inline-flex items-center gap-2 px-4 py-2.5 bg-[#66001F] hover:bg-[#52001A] text-white text-xs font-bold rounded-xl shadow-sm transition">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
                 {{ __('safi.new_expense') }}
             </a>
@@ -20,17 +20,17 @@
         <form method="GET" action="{{ route('expenses.index') }}" class="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-sm grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.search') }}</label>
-                <input type="text" name="search" value="{{ $search }}" placeholder="{{ __('safi.expense_title') }}..." class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="text" name="search" value="{{ $search }}" placeholder="{{ __('safi.expense_title') }}..." class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.date_from') }}</label>
-                <input type="date" name="date_from" value="{{ $dateFrom }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="date" name="date_from" value="{{ $dateFrom }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div>
                 <label class="block text-[11px] font-semibold text-slate-500 uppercase mb-1">{{ __('safi.date_to') }}</label>
-                <input type="date" name="date_to" value="{{ $dateTo }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#0b5497] focus:ring-[#0b5497]" />
+                <input type="date" name="date_to" value="{{ $dateTo }}" class="w-full text-xs rounded-xl border-slate-300 focus:border-[#66001F] focus:ring-[#66001F]" />
             </div>
 
             <div class="flex items-center gap-2">
@@ -76,7 +76,7 @@
                             </td>
                             <td class="px-6 py-4 text-end">
                                 <div class="inline-flex items-center gap-1.5">
-                                    <a href="{{ route('expenses.edit', $e) }}" class="p-1.5 text-slate-400 hover:text-blue-700 rounded-lg hover:bg-slate-100" title="{{ __('safi.edit') }}">
+                                    <a href="{{ route('expenses.edit', $e) }}" class="p-1.5 text-slate-400 hover:text-ocean-700 rounded-lg hover:bg-slate-100" title="{{ __('safi.edit') }}">
                                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
                                     </a>
 

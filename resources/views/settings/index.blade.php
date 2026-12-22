@@ -19,7 +19,7 @@
                 </div>
             </div>
 
-            <span class="text-xs font-extrabold text-[#0b5497] ">
+            <span class="text-xs font-extrabold text-[#66001F] ">
                 Safi Financial Appliance
             </span>
         </div>

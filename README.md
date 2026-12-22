@@ -1,53 +1,43 @@
-# Safi (صافي) — Executive Merchant Profit, Inventory & Treasury Platform
+# Safi (صافي) — Merchant Profit, Inventory & Treasury Suite
 
-[![Zero-Login Interactive Demo](https://img.shields.io/badge/Interactive%20Demo-Try%20Without%20Login-10B981?style=for-the-badge)](https://ammaral-saadi.github.io/Portfolio/demos/safi)
-[![Portfolio Case Study](https://img.shields.io/badge/Architecture-Case%20Study-0F172A?style=for-the-badge)](https://ammaral-saadi.github.io/Portfolio/projects/safi-merchant-profit-treasury)
-[![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![PHP](https://img.shields.io/badge/PHP-8.3+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
-[![PHPUnit](https://img.shields.io/badge/Tests-PHPUnit%20Suite-0EA5E9?style=for-the-badge)](https://phpunit.de)
+Bilingual (**Arabic RTL / English**) financial and inventory tracking system built with **Laravel** for merchants to track per-piece purchases, sales, net profit, expenses, treasury cashflow, and employee ledgers with **3-decimal JOD precision**.
 
-> **Try Online Instantly (No Sign-In Required):** [https://ammaral-saadi.github.io/Portfolio/demos/safi](https://ammaral-saadi.github.io/Portfolio/demos/safi)  
-> **Architecture Case Study:** [https://ammaral-saadi.github.io/Portfolio/projects/safi-merchant-profit-treasury](https://ammaral-saadi.github.io/Portfolio/projects/safi-merchant-profit-treasury)
-
-> **Track what you buy, what you sell, and what you actually keep.**  
-> **تتبّع ما تشتري، ما تبيع، وما تبقيه في جيبك حقاً.**
-
-**Safi** is an Arabic-first RTL financial operations platform engineered for merchants and entrepreneurs to track per-piece inventory lifecycles, counterparties (suppliers & customers), treasury cashflow, employee accounts, operating expenses, and precise daily/monthly/yearly net profit reports in **Jordanian Dinars (`JOD`, 3-decimal fils accuracy)**.
+**Live Interactive Demo (No Login Required):** https://ammaral-saadi.github.io/Portfolio/demos/safi  
+**All Live Demos:** https://ammaral-saadi.github.io/Portfolio/demos
 
 ---
 
-## Core Accounting Invariants
+## Key Features
+- **Per-Piece Profit Accounting:** Accurate cost-to-sale matching with settled-only P&L logic and loss/date safeguards.
+- **3-Decimal Currency Precision:** Built specifically for Jordanian Dinar (`JOD`) accounting.
+- **Treasury & Ledgers:** Tracks purchases, sales, pending balances, operating expenses, other income, and employee accounts.
+- **Analytics & Reports:** Daily, monthly, and yearly reports with Chart.js visualizations and printable PDF exports.
+- **Consistent Design System:** **Burgundy (`#66001F`) & Cream (`#FEFCEF`)** theme with `Plus Jakarta Sans` + `Cairo`.
 
-- **Per-Piece Lifecycle (`1:1`):** Every purchased unit links to at most one sale (`sales.purchase_id` unique constraint). Reversing a sale cleanly returns the piece to stock.
-- **Settled-Only P&L Accuracy:** Only transactions marked `done` flow into Gross Profit and Net Profit (`Gross Profit + Other Income - Total Expenses`); unsettled `pending` orders are tracked separately.
-- **Referential & Chronological Guards:** Prevents deleting purchases with active sales or counterparties with linked transactions, blocks sales dated before purchase dates, and flags below-cost loss transactions clearly in the UI.
-- **Zero-CDN Analytics & Arabic PDFs:** Local npm-bundled Chart.js dashboards + DomPDF/Ar-PHP print-ready Arabic reports.
+## Tech Stack
+- **Backend:** PHP 8.2+, Laravel, SQLite / MySQL
+- **Frontend:** Blade, Tailwind CSS, Alpine.js, Chart.js, Vite
+- **PDFs:** Chromium / DomPDF Arabic RTL report generation
 
-## Quick Start
+## How to Run Locally
 
+### Option 1 — Windows (1-Click, Silent)
+1. Double-click **`START.bat`** — starts the server silently at `http://127.0.0.1:8000`.
+2. Double-click **`STOP.bat`** to shut down cleanly.
+
+### Option 2 — Manual CLI
 ```bash
-git clone https://github.com/AmmarAl-saadi/Safi.git
-cd Safi
 composer install
-npm install
+npm install && npm run build
 cp .env.example .env
 php artisan key:generate
-php artisan migrate:fresh --seed
-npm run build
-php artisan serve
+php artisan migrate --seed
+php artisan serve --host=127.0.0.1 --port=8000
 ```
 
-Open `http://127.0.0.1:8000/login` (local seeded demo credentials: `admin@safi.test` / `password`).
+## Security Notes
+- Set `APP_ENV=production`, `APP_DEBUG=false`, and strong `ADMIN_EMAIL` / `ADMIN_PASSWORD` values on live deployments.
+- `.env` and SQLite databases are strictly excluded via `.gitignore`.
 
-### Run Automated Test Suite & Code Style Checks
-```bash
-php artisan test
-./vendor/bin/pint --test
-```
-
----
-
-## License & Copyright
-
-**Copyright © 2026 Ammar Al-Saadi.** All rights reserved. See [LICENSE](./LICENSE).  
-[Portfolio & Live Demos](https://ammaral-saadi.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/ammar-al-saadi) · [GitHub](https://github.com/AmmarAl-saadi) · ammar.bzns@outlook.com
+## Copyright
+© **Ammar Al-Saadi**. All rights reserved.
